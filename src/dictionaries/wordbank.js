@@ -1725,6 +1725,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "挨挨憑憑",
+    "w0": {
+      "initial": "a",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "a",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ang",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "b",
+      "final": "ang",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "挨挨擠擠",
     "w0": {
       "initial": "a",
@@ -2412,29 +2435,6 @@ const wordbank = [
       "initial": "l",
       "final": "eoi",
       "tone": "4"
-    }
-  },
-  {
-    "idiom": "壓倒多數",
-    "w0": {
-      "initial": "a",
-      "final": "at",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "d",
-      "final": "ou",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "d",
-      "final": "o",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "s",
-      "final": "ou",
-      "tone": "3"
     }
   },
   {
@@ -13337,29 +13337,6 @@ const wordbank = [
       "initial": "j",
       "final": "yut",
       "tone": "6"
-    }
-  },
-  {
-    "idiom": "不避艱險",
-    "w0": {
-      "initial": "b",
-      "final": "at",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "b",
-      "final": "ei",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "g",
-      "final": "aan",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "im",
-      "tone": "2"
     }
   },
   {
@@ -46207,29 +46184,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "隨之而來",
-    "w0": {
-      "initial": "c",
-      "final": "eoi",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "z",
-      "final": "i",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "i",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "l",
-      "final": "oi",
-      "tone": "4"
-    }
-  },
-  {
     "idiom": "春秋繁露",
     "w0": {
       "initial": "c",
@@ -56461,6 +56415,29 @@ const wordbank = [
     "w3": {
       "initial": "c",
       "final": "it",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "程序設計",
+    "w0": {
+      "initial": "c",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "eoi",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "it",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ai",
       "tone": "3"
     }
   },
@@ -67298,6 +67275,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "處理垃圾",
+    "w0": {
+      "initial": "c",
+      "final": "yu",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "aap",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "aap",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "處世原則",
     "w0": {
       "initial": "c",
@@ -67984,29 +67984,6 @@ const wordbank = [
     "w3": {
       "initial": "l",
       "final": "ei",
-      "tone": "4"
-    }
-  },
-  {
-    "idiom": "寸步難行",
-    "w0": {
-      "initial": "c",
-      "final": "yun",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "b",
-      "final": "ou",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "n",
-      "final": "aan",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "ang",
       "tone": "4"
     }
   },
@@ -70058,29 +70035,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "打成一片",
-    "w0": {
-      "initial": "d",
-      "final": "aa",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "ing",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "at",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "p",
-      "final": "in",
-      "tone": "3"
-    }
-  },
-  {
     "idiom": "打白鴿轉",
     "w0": {
       "initial": "d",
@@ -71527,6 +71481,29 @@ const wordbank = [
       "initial": "s",
       "final": "an",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "打成一片",
+    "w0": {
+      "initial": "d",
+      "final": "aa",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "p",
+      "final": "in",
+      "tone": "3"
     }
   },
   {
@@ -78629,29 +78606,6 @@ const wordbank = [
       "initial": "s",
       "final": "ak",
       "tone": "1"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "oi",
-      "tone": "2"
-    }
-  },
-  {
-    "idiom": "擔沙填海",
-    "w0": {
-      "initial": "d",
-      "final": "aam",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "aa",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "t",
-      "final": "in",
-      "tone": "4"
     },
     "w3": {
       "initial": "h",
@@ -89604,29 +89558,6 @@ const wordbank = [
     "w3": {
       "initial": "a",
       "final": "a",
-      "tone": "3"
-    }
-  },
-  {
-    "idiom": "點樣收費",
-    "w0": {
-      "initial": "d",
-      "final": "im",
-      "tone": "2"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "oeng",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "au",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "f",
-      "final": "ai",
       "tone": "3"
     }
   },
@@ -104788,6 +104719,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "花月佳期",
+    "w0": {
+      "initial": "f",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "yut",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "k",
+      "final": "ei",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "花呢花碌",
     "w0": {
       "initial": "f",
@@ -111478,29 +111432,6 @@ const wordbank = [
       "initial": "z",
       "final": "ok",
       "tone": "3"
-    }
-  },
-  {
-    "idiom": "分毫之差",
-    "w0": {
-      "initial": "f",
-      "final": "an",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "z",
-      "final": "i",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "c",
-      "final": "aa",
-      "tone": "1"
     }
   },
   {
@@ -122610,29 +122541,6 @@ const wordbank = [
       "initial": "s",
       "final": "ik",
       "tone": "1"
-    }
-  },
-  {
-    "idiom": "芙蓉出水",
-    "w0": {
-      "initial": "f",
-      "final": "u",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "ung",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "c",
-      "final": "eot",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "s",
-      "final": "eoi",
-      "tone": "2"
     }
   },
   {
@@ -137724,6 +137632,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "金碧熒煌",
+    "w0": {
+      "initial": "g",
+      "final": "am",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ik",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "w",
+      "final": "ong",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "金翅噪鶥",
     "w0": {
       "initial": "g",
@@ -144575,29 +144506,6 @@ const wordbank = [
       "initial": "b",
       "final": "ou",
       "tone": "6"
-    }
-  },
-  {
-    "idiom": "九不搭八",
-    "w0": {
-      "initial": "g",
-      "final": "au",
-      "tone": "2"
-    },
-    "w1": {
-      "initial": "b",
-      "final": "at",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "d",
-      "final": "aap",
-      "tone": "3"
-    },
-    "w3": {
-      "initial": "b",
-      "final": "aat",
-      "tone": "3"
     }
   },
   {
@@ -155595,29 +155503,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "結夥搶劫",
-    "w0": {
-      "initial": "g",
-      "final": "it",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "f",
-      "final": "o",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "c",
-      "final": "oeng",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "ip",
-      "tone": "3"
-    }
-  },
-  {
     "idiom": "結結巴巴",
     "w0": {
       "initial": "g",
@@ -162629,6 +162514,29 @@ const wordbank = [
     "w3": {
       "initial": "l",
       "final": "ok",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "告士打道",
+    "w0": {
+      "initial": "g",
+      "final": "ou",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "i",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "aa",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
       "tone": "6"
     }
   },
@@ -192579,6 +192487,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "氣定神閒",
+    "w0": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "ing",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "aan",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "氣度恢宏",
     "w0": {
       "initial": "h",
@@ -199337,29 +199268,6 @@ const wordbank = [
     "w3": {
       "initial": "g",
       "final": "aa",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "香港樂高",
-    "w0": {
-      "initial": "h",
-      "final": "oeng",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "g",
-      "final": "ong",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "l",
-      "final": "ok",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "ou",
       "tone": "1"
     }
   },
@@ -210354,29 +210262,6 @@ const wordbank = [
     "w3": {
       "initial": "k",
       "final": "au",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "洪都拉斯",
-    "w0": {
-      "initial": "h",
-      "final": "ung",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "d",
-      "final": "ou",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "l",
-      "final": "aai",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "s",
-      "final": "i",
       "tone": "1"
     }
   },
@@ -309235,29 +309120,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "唔見得光",
-    "w0": {
-      "initial": "m",
-      "final": "",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "g",
-      "final": "in",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "d",
-      "final": "ak",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "gw",
-      "final": "ong",
-      "tone": "1"
-    }
-  },
-  {
     "idiom": "唔見到你",
     "w0": {
       "initial": "m",
@@ -313786,6 +313648,29 @@ const wordbank = [
       "initial": "g",
       "final": "ung",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "馬房文化",
+    "w0": {
+      "initial": "m",
+      "final": "aa",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "aa",
+      "tone": "3"
     }
   },
   {
@@ -320525,29 +320410,6 @@ const wordbank = [
       "initial": "j",
       "final": "an",
       "tone": "4"
-    }
-  },
-  {
-    "idiom": "民怨鼎沸",
-    "w0": {
-      "initial": "m",
-      "final": "an",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "yun",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "d",
-      "final": "ing",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "f",
-      "final": "ai",
-      "tone": "3"
     }
   },
   {
@@ -331568,29 +331430,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "摩擦阻力",
-    "w0": {
-      "initial": "m",
-      "final": "o",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "c",
-      "final": "aat",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "z",
-      "final": "o",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "l",
-      "final": "ik",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "磨杵成針",
     "w0": {
       "initial": "m",
@@ -335797,6 +335636,29 @@ const wordbank = [
       "initial": "z",
       "final": "aak",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "無孔不入",
+    "w0": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ung",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "ap",
+      "tone": "6"
     }
   },
   {
@@ -353441,29 +353303,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "你唔係㗎",
-    "w0": {
-      "initial": "n",
-      "final": "ei",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "h",
-      "final": "ai",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "aa",
-      "tone": "3"
-    }
-  },
-  {
     "idiom": "你唔係去",
     "w0": {
       "initial": "n",
@@ -364087,29 +363926,6 @@ const wordbank = [
       "initial": "c",
       "final": "e",
       "tone": "1"
-    }
-  },
-  {
-    "idiom": "我去搵佢",
-    "w0": {
-      "initial": "ng",
-      "final": "o",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "eoi",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "w",
-      "final": "an",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "k",
-      "final": "eoi",
-      "tone": "5"
     }
   },
   {
@@ -385779,29 +385595,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "三陽開泰",
-    "w0": {
-      "initial": "s",
-      "final": "aam",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "oeng",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "h",
-      "final": "oi",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "t",
-      "final": "aai",
-      "tone": "3"
-    }
-  },
-  {
     "idiom": "三元及第",
     "w0": {
       "initial": "s",
@@ -389870,6 +389663,29 @@ const wordbank = [
       "initial": "f",
       "final": "o",
       "tone": "2"
+    }
+  },
+  {
+    "idiom": "殺人遊戲",
+    "w0": {
+      "initial": "s",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "au",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
     }
   },
   {
@@ -407698,29 +407514,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "手拉葫蘆",
-    "w0": {
-      "initial": "s",
-      "final": "au",
-      "tone": "2"
-    },
-    "w1": {
-      "initial": "l",
-      "final": "aai",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "w",
-      "final": "u",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "l",
-      "final": "ou",
-      "tone": "4"
-    }
-  },
-  {
     "idiom": "搜唔搜到",
     "w0": {
       "initial": "s",
@@ -412018,6 +411811,29 @@ const wordbank = [
     "w3": {
       "initial": "g",
       "final": "u",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "死而不僵",
+    "w0": {
+      "initial": "s",
+      "final": "ei",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "i",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "oeng",
       "tone": "1"
     }
   },
@@ -440565,29 +440381,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "索然寡味",
-    "w0": {
-      "initial": "s",
-      "final": "ok",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "in",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "gw",
-      "final": "aa",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "m",
-      "final": "ei",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "塑料花盆",
     "w0": {
       "initial": "s",
@@ -444794,6 +444587,29 @@ const wordbank = [
       "initial": "z",
       "final": "oeng",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "選舉法庭",
+    "w0": {
+      "initial": "s",
+      "final": "yun",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "eoi",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "f",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "ing",
+      "tone": "4"
     }
   },
   {
@@ -455604,6 +455420,29 @@ const wordbank = [
       "initial": "z",
       "final": "i",
       "tone": "6"
+    }
+  },
+  {
+    "idiom": "天命難違",
+    "w0": {
+      "initial": "t",
+      "final": "in",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ing",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "n",
+      "final": "aan",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "w",
+      "final": "ai",
+      "tone": "4"
     }
   },
   {
@@ -466574,6 +466413,29 @@ const wordbank = [
     "w3": {
       "initial": "w",
       "final": "aa",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "話唔倒事",
+    "w0": {
+      "initial": "w",
+      "final": "aa",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "i",
       "tone": "6"
     }
   },
@@ -488540,6 +488402,29 @@ const wordbank = [
       "initial": "g",
       "final": "ong",
       "tone": "2"
+    }
+  },
+  {
+    "idiom": "真係嗍氣",
+    "w0": {
+      "initial": "z",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ai",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "ok",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
     }
   },
   {
@@ -536061,29 +535946,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "挨挨憑憑",
-    "w0": {
-      "initial": "a",
-      "final": "ai",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "a",
-      "final": "ai",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "ang",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "b",
-      "final": "ang",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "埃布羅河",
     "w0": {
       "initial": "a",
@@ -541420,29 +541282,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "濱田靖一",
-    "w0": {
-      "initial": "b",
-      "final": "an",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "t",
-      "final": "in",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "z",
-      "final": "ing",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "at",
-      "tone": "1"
-    }
-  },
-  {
     "idiom": "濱州地區",
     "w0": {
       "initial": "b",
@@ -541624,6 +541463,29 @@ const wordbank = [
       "initial": "j",
       "final": "yun",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "不避艱險",
+    "w0": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ei",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "im",
+      "tone": "2"
     }
   },
   {
@@ -546477,6 +546339,29 @@ const wordbank = [
       "initial": "g",
       "final": "ei",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "玻璃幕牆",
+    "w0": {
+      "initial": "b",
+      "final": "o",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "ok",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "oeng",
+      "tone": "4"
     }
   },
   {
@@ -552874,6 +552759,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "隨之而來",
+    "w0": {
+      "initial": "c",
+      "final": "eoi",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "i",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "oi",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "春秋大夢",
     "w0": {
       "initial": "c",
@@ -555930,29 +555838,6 @@ const wordbank = [
       "initial": "j",
       "final": "in",
       "tone": "4"
-    }
-  },
-  {
-    "idiom": "程序設計",
-    "w0": {
-      "initial": "c",
-      "final": "ing",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "z",
-      "final": "eoi",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "c",
-      "final": "it",
-      "tone": "3"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "ai",
-      "tone": "3"
     }
   },
   {
@@ -560533,6 +560418,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "寸步難行",
+    "w0": {
+      "initial": "c",
+      "final": "yun",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "n",
+      "final": "aan",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "aang",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "寸步難移",
     "w0": {
       "initial": "c",
@@ -564693,6 +564601,29 @@ const wordbank = [
       "initial": "t",
       "final": "ong",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "擔沙填海",
+    "w0": {
+      "initial": "d",
+      "final": "aam",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "in",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "oi",
+      "tone": "2"
     }
   },
   {
@@ -578404,6 +578335,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "分毫之差",
+    "w0": {
+      "initial": "f",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "aa",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "分期付款",
     "w0": {
       "initial": "f",
@@ -583529,6 +583483,29 @@ const wordbank = [
     "w3": {
       "initial": "z",
       "final": "eon",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "芙蓉出水",
+    "w0": {
+      "initial": "f",
+      "final": "u",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "eot",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "eoi",
       "tone": "2"
     }
   },
@@ -589992,29 +589969,6 @@ const wordbank = [
     "w3": {
       "initial": "ng",
       "final": "aam",
-      "tone": "4"
-    }
-  },
-  {
-    "idiom": "金碧熒煌",
-    "w0": {
-      "initial": "g",
-      "final": "am",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "b",
-      "final": "ik",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "ing",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "w",
-      "final": "ong",
       "tone": "4"
     }
   },
@@ -597816,6 +597770,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "結夥搶劫",
+    "w0": {
+      "initial": "g",
+      "final": "it",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "o",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "oeng",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ip",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "結核桿菌",
     "w0": {
       "initial": "g",
@@ -600895,29 +600872,6 @@ const wordbank = [
       "initial": "s",
       "final": "aang",
       "tone": "1"
-    }
-  },
-  {
-    "idiom": "告士打道",
-    "w0": {
-      "initial": "g",
-      "final": "ou",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "i",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "d",
-      "final": "aa",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "d",
-      "final": "ou",
-      "tone": "6"
     }
   },
   {
@@ -615342,29 +615296,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "熹平石經",
-    "w0": {
-      "initial": "h",
-      "final": "ei",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "p",
-      "final": "ing",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "ek",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "ing",
-      "tone": "1"
-    }
-  },
-  {
     "idiom": "嬉笑怒罵",
     "w0": {
       "initial": "h",
@@ -615706,29 +615637,6 @@ const wordbank = [
     "w3": {
       "initial": "ng",
       "final": "au",
-      "tone": "4"
-    }
-  },
-  {
-    "idiom": "氣定神閒",
-    "w0": {
-      "initial": "h",
-      "final": "ei",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "d",
-      "final": "ing",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "an",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "aan",
       "tone": "4"
     }
   },
@@ -616925,29 +616833,6 @@ const wordbank = [
     "w3": {
       "initial": "n",
       "final": "aap",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "氫原子核",
-    "w0": {
-      "initial": "h",
-      "final": "ing",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "yun",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "z",
-      "final": "i",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "at",
       "tone": "6"
     }
   },
@@ -623366,6 +623251,29 @@ const wordbank = [
       "initial": "s",
       "final": "eon",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "洪都拉斯",
+    "w0": {
+      "initial": "h",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
     }
   },
   {
@@ -648140,6 +648048,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "孑影孤單",
+    "w0": {
+      "initial": "k",
+      "final": "it",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "ing",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "u",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "aan",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "孑立無依",
     "w0": {
       "initial": "k",
@@ -661572,6 +661503,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "唔見得光",
+    "w0": {
+      "initial": "m",
+      "final": "",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "in",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ak",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "gw",
+      "final": "ong",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "唔見得人",
     "w0": {
       "initial": "m",
@@ -661960,29 +661914,6 @@ const wordbank = [
       "initial": "z",
       "final": "i",
       "tone": "2"
-    }
-  },
-  {
-    "idiom": "馬房文化",
-    "w0": {
-      "initial": "m",
-      "final": "aa",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "f",
-      "final": "ong",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "m",
-      "final": "an",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "f",
-      "final": "aa",
-      "tone": "3"
     }
   },
   {
@@ -665226,6 +665157,29 @@ const wordbank = [
       "initial": "w",
       "final": "aa",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "民怨鼎沸",
+    "w0": {
+      "initial": "m",
+      "final": "an",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ing",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "ai",
+      "tone": "3"
     }
   },
   {
@@ -669783,6 +669737,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "摩擦阻力",
+    "w0": {
+      "initial": "m",
+      "final": "o",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "o",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ik",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "磨刀霍霍",
     "w0": {
       "initial": "m",
@@ -671022,29 +670999,6 @@ const wordbank = [
       "initial": "ng",
       "final": "au",
       "tone": "4"
-    }
-  },
-  {
-    "idiom": "無孔不入",
-    "w0": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "ung",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "at",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "ap",
-      "tone": "6"
     }
   },
   {
@@ -689609,6 +689563,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "三陽開泰",
+    "w0": {
+      "initial": "s",
+      "final": "aam",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "oeng",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "oi",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "aai",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "三元里站",
     "w0": {
       "initial": "s",
@@ -698556,6 +698533,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "手拉葫蘆",
+    "w0": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "w",
+      "final": "u",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "首腦會議",
     "w0": {
       "initial": "s",
@@ -699772,29 +699772,6 @@ const wordbank = [
       "initial": "m",
       "final": "ing",
       "tone": "4"
-    }
-  },
-  {
-    "idiom": "死而不僵",
-    "w0": {
-      "initial": "s",
-      "final": "ei",
-      "tone": "2"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "i",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "at",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "oeng",
-      "tone": "1"
     }
   },
   {
@@ -712011,6 +711988,29 @@ const wordbank = [
     }
   },
   {
+    "idiom": "索然寡味",
+    "w0": {
+      "initial": "s",
+      "final": "ok",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "in",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "gw",
+      "final": "aa",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "ei",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "索然無味",
     "w0": {
       "initial": "s",
@@ -713825,29 +713825,6 @@ const wordbank = [
       "initial": "f",
       "final": "aat",
       "tone": "3"
-    }
-  },
-  {
-    "idiom": "選舉法庭",
-    "w0": {
-      "initial": "s",
-      "final": "yun",
-      "tone": "2"
-    },
-    "w1": {
-      "initial": "g",
-      "final": "eoi",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "f",
-      "final": "aat",
-      "tone": "3"
-    },
-    "w3": {
-      "initial": "t",
-      "final": "ing",
-      "tone": "4"
     }
   },
   {
@@ -717873,29 +717850,6 @@ const wordbank = [
       "initial": "g",
       "final": "aa",
       "tone": "1"
-    }
-  },
-  {
-    "idiom": "天命難違",
-    "w0": {
-      "initial": "t",
-      "final": "in",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "ing",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "n",
-      "final": "aan",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "w",
-      "final": "ai",
-      "tone": "4"
     }
   },
   {
@@ -736138,29 +736092,6 @@ const wordbank = [
     }
   },
   {
-    "idiom": "職權範圍",
-    "w0": {
-      "initial": "z",
-      "final": "ik",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "k",
-      "final": "yun",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "f",
-      "final": "aan",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "w",
-      "final": "ai",
-      "tone": "4"
-    }
-  },
-  {
     "idiom": "積薪厝火",
     "w0": {
       "initial": "z",
@@ -743724,29 +743655,6 @@ const wordbank = [
     "w3": {
       "initial": "w",
       "final": "ui",
-      "tone": "2"
-    }
-  },
-  {
-    "idiom": "中央軍委",
-    "w0": {
-      "initial": "z",
-      "final": "ung",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "oeng",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "gw",
-      "final": "an",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "w",
-      "final": "ai",
       "tone": "2"
     }
   },

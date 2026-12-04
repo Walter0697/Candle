@@ -67118,7 +67118,7 @@ const dictionary = [
     "w0": {
       "initial": "d",
       "final": "aa",
-      "tone": "1"
+      "tone": "2"
     },
     "w1": {
       "initial": "s",
@@ -67546,7 +67546,7 @@ const dictionary = [
     },
     "w3": {
       "initial": "h",
-      "final": "ang",
+      "final": "aang",
       "tone": "4"
     }
   },
