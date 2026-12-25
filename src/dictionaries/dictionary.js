@@ -6605,7 +6605,7 @@ const dictionary = [
     "w0": {
       "initial": "z",
       "final": "am",
-      "tone": "3"
+      "tone": "2"
     },
     "w1": {
       "initial": "gw",
@@ -6857,7 +6857,7 @@ const dictionary = [
     "idiom": "爭先恐後",
     "w0": {
       "initial": "z",
-      "final": "ang",
+      "final": "aang",
       "tone": "1"
     },
     "w1": {
@@ -8167,8 +8167,8 @@ const dictionary = [
   {
     "idiom": "鷸蚌相爭",
     "w0": {
-      "initial": "n",
-      "final": "eot",
+      "initial": "j",
+      "final": "yut",
       "tone": "6"
     },
     "w1": {
@@ -8230,7 +8230,7 @@ const dictionary = [
     "w3": {
       "initial": "s",
       "final": "ou",
-      "tone": "3"
+      "tone": "2"
     }
   },
   {
@@ -11105,7 +11105,7 @@ const dictionary = [
     "w3": {
       "initial": "z",
       "final": "yun",
-      "tone": "3"
+      "tone": "2"
     }
   },
   {
@@ -13459,7 +13459,7 @@ const dictionary = [
     "w0": {
       "initial": "s",
       "final": "ou",
-      "tone": "3"
+      "tone": "2"
     },
     "w1": {
       "initial": "b",
@@ -13474,7 +13474,7 @@ const dictionary = [
     "w3": {
       "initial": "s",
       "final": "ou",
-      "tone": "3"
+      "tone": "2"
     }
   },
   {
@@ -22168,7 +22168,7 @@ const dictionary = [
     "w3": {
       "initial": "j",
       "final": "e",
-      "tone": "6"
+      "tone": "2"
     }
   },
   {
@@ -25785,7 +25785,7 @@ const dictionary = [
   {
     "idiom": "彌足珍貴",
     "w0": {
-      "initial": "n",
+      "initial": "m",
       "final": "ei",
       "tone": "4"
     },
@@ -27136,7 +27136,7 @@ const dictionary = [
     "w3": {
       "initial": "g",
       "final": "un",
-      "tone": "1"
+      "tone": "3"
     }
   },
   {
@@ -33178,8 +33178,8 @@ const dictionary = [
       "tone": "4"
     },
     "w2": {
-      "initial": "j",
-      "final": "yu",
+      "initial": "n",
+      "final": "eoi",
       "tone": "5"
     },
     "w3": {
@@ -35562,7 +35562,7 @@ const dictionary = [
     "w0": {
       "initial": "l",
       "final": "aam",
-      "tone": "6"
+      "tone": "5"
     },
     "w1": {
       "initial": "s",
@@ -37647,7 +37647,7 @@ const dictionary = [
     "w3": {
       "initial": "z",
       "final": "ing",
-      "tone": "1"
+      "tone": "2"
     }
   },
   {
@@ -38866,7 +38866,7 @@ const dictionary = [
     "w3": {
       "initial": "z",
       "final": "ung",
-      "tone": "1"
+      "tone": "3"
     }
   },
   {
@@ -39518,7 +39518,7 @@ const dictionary = [
     "w0": {
       "initial": "j",
       "final": "iu",
-      "tone": "1"
+      "tone": "2"
     },
     "w1": {
       "initial": "m",
@@ -40213,7 +40213,7 @@ const dictionary = [
     "w1": {
       "initial": "h",
       "final": "ang",
-      "tone": "6"
+      "tone": "4"
     },
     "w2": {
       "initial": "j",
@@ -40236,7 +40236,7 @@ const dictionary = [
     "w1": {
       "initial": "h",
       "final": "ang",
-      "tone": "6"
+      "tone": "4"
     },
     "w2": {
       "initial": "g",
@@ -40424,7 +40424,7 @@ const dictionary = [
     },
     "w2": {
       "initial": "z",
-      "final": "ing",
+      "final": "eng",
       "tone": "3"
     },
     "w3": {
@@ -48388,7 +48388,7 @@ const dictionary = [
     "w3": {
       "initial": "s",
       "final": "aan",
-      "tone": "3"
+      "tone": "2"
     }
   },
   {
@@ -49022,7 +49022,7 @@ const dictionary = [
     "w1": {
       "initial": "z",
       "final": "oek",
-      "tone": "3"
+      "tone": "2"
     },
     "w2": {
       "initial": "w",
@@ -49165,10 +49165,10 @@ const dictionary = [
     "w2": {
       "initial": "p",
       "final": "aang",
-      "tone": "1"
+      "tone": "4"
     },
     "w3": {
-      "initial": "p",
+      "initial": "b",
       "final": "aai",
       "tone": "3"
     }
@@ -52259,7 +52259,7 @@ const dictionary = [
     "idiom": "刻不容緩",
     "w0": {
       "initial": "h",
-      "final": "ak",
+      "final": "aak",
       "tone": "1"
     },
     "w1": {
@@ -58110,7 +58110,7 @@ const dictionary = [
       "tone": "4"
     },
     "w2": {
-      "initial": "ng",
+      "initial": "g",
       "final": "at",
       "tone": "6"
     },
@@ -67118,7 +67118,7 @@ const dictionary = [
     "w0": {
       "initial": "d",
       "final": "aa",
-      "tone": "1"
+      "tone": "2"
     },
     "w1": {
       "initial": "s",
@@ -73281,7 +73281,7 @@ const dictionary = [
     "idiom": "惻隱之心",
     "w0": {
       "initial": "c",
-      "final": "ak",
+      "final": "aak",
       "tone": "1"
     },
     "w1": {
@@ -74907,7 +74907,7 @@ const dictionary = [
     "w3": {
       "initial": "m",
       "final": "in",
-      "tone": "6"
+      "tone": "2"
     }
   },
   {

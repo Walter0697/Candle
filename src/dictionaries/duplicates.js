@@ -1,5 +1,77 @@
 const duplicates = [
   {
+    "idiom": "阿崩叫狗",
+    "idiom2": "亞崩叫狗",
+    "w0": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ang",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "iu",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "au",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "阿崩養狗",
+    "idiom2": "亞崩養狗",
+    "w0": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ang",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "oeng",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "au",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "阿保阿勝",
+    "idiom2": "亞保亞勝",
+    "w0": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "阿塞拜疆",
     "idiom2": "阿塞拜彊",
     "w0": {
@@ -21,6 +93,30 @@ const duplicates = [
       "initial": "g",
       "final": "oeng",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "阿福阿壽",
+    "idiom2": "亞福亞壽",
+    "w0": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "au",
+      "tone": "6"
     }
   },
   {
@@ -69,6 +165,102 @@ const duplicates = [
       "initial": "m",
       "final": "aau",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "阿杰梅爾",
+    "idiom2": "阿傑梅爾",
+    "w0": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "it",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "ui",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "i",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "阿拉巴馬",
+    "idiom2": "亞拉巴馬",
+    "w0": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "aa",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "阿聾送殯",
+    "idiom2": "亞聾送殯",
+    "w0": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "ung",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "b",
+      "final": "an",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "阿茂阿壽",
+    "idiom2": "亞茂亞壽",
+    "w0": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "au",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "au",
+      "tone": "6"
     }
   },
   {
@@ -192,6 +384,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "阿威阿水",
+    "idiom2": "亞威亞水",
+    "w0": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "eoi",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "阿豬阿狗",
     "idiom2": "亞豬亞狗",
     "w0": {
@@ -213,6 +429,102 @@ const duplicates = [
       "initial": "g",
       "final": "au",
       "tone": "2"
+    }
+  },
+  {
+    "idiom": "挨挨憑憑",
+    "idiom2": "挨挨凭凭",
+    "w0": {
+      "initial": "a",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "a",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ang",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "b",
+      "final": "ang",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "挨街憑巷",
+    "idiom2": "挨街凭巷",
+    "w0": {
+      "initial": "a",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ang",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ong",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "暗渡陳倉",
+    "idiom2": "暗度陳倉",
+    "w0": {
+      "initial": "a",
+      "final": "m",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "ong",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "歐陽珮珊",
+    "idiom2": "歐陽佩珊",
+    "w0": {
+      "initial": "a",
+      "final": "u",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "oeng",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "p",
+      "final": "ui",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "aan",
+      "tone": "1"
     }
   },
   {
@@ -240,6 +552,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "霸巷鷄乸",
+    "idiom2": "霸巷雞乸",
+    "w0": {
+      "initial": "b",
+      "final": "aa",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ong",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "n",
+      "final": "aa",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "百屌成材",
     "idiom2": "百屌成才",
     "w0": {
@@ -264,6 +600,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "百花爭豔",
+    "idiom2": "百花爭艷",
+    "w0": {
+      "initial": "b",
+      "final": "aak",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "ang",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "im",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "百廢具興",
     "idiom2": "百廢俱興",
     "w0": {
@@ -285,6 +645,54 @@ const duplicates = [
       "initial": "h",
       "final": "ing",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "白費脣舌",
+    "idiom2": "白費唇舌",
+    "w0": {
+      "initial": "b",
+      "final": "aak",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eon",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "it",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "白喫白喝",
+    "idiom2": "白吃白喝",
+    "w0": {
+      "initial": "b",
+      "final": "aak",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aak",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ot",
+      "tone": "3"
     }
   },
   {
@@ -360,26 +768,98 @@ const duplicates = [
     }
   },
   {
-    "idiom": "畀晒錢未",
-    "idiom2": "畀咗錢未",
+    "idiom": "畢畢剝剝",
+    "idiom2": "熚熚剝剝",
     "w0": {
       "initial": "b",
-      "final": "ei",
-      "tone": "2"
+      "final": "at",
+      "tone": "1"
     },
     "w1": {
-      "initial": "s",
-      "final": "aai",
-      "tone": "3"
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
     },
     "w2": {
-      "initial": "c",
-      "final": "in",
-      "tone": "2"
+      "initial": "m",
+      "final": "ok",
+      "tone": "1"
     },
     "w3": {
       "initial": "m",
-      "final": "ei",
+      "final": "ok",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "蓽門圭竇",
+    "idiom2": "篳門閨竇",
+    "w0": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "un",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "gw",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "au",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "不識擡舉",
+    "idiom2": "不識抬舉",
+    "w0": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ik",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "eoi",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "跋前躓後",
+    "idiom2": "跋前疐後",
+    "w0": {
+      "initial": "b",
+      "final": "at",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "in",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "i",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "au",
       "tone": "6"
     }
   },
@@ -405,6 +885,30 @@ const duplicates = [
       "initial": "g",
       "final": "oek",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "被動吸菸",
+    "idiom2": "被動吸煙",
+    "w0": {
+      "initial": "b",
+      "final": "ei",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "ung",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "k",
+      "final": "ap",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
     }
   },
   {
@@ -528,30 +1032,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "邊個話架",
-    "idiom2": "邊個話㗎",
-    "w0": {
-      "initial": "b",
-      "final": "in",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "g",
-      "final": "o",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "w",
-      "final": "aa",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "aa",
-      "tone": "3"
-    }
-  },
-  {
     "idiom": "砰砰嘭嘭",
     "idiom2": "乒乒嘭嘭",
     "w0": {
@@ -578,6 +1058,54 @@ const duplicates = [
   {
     "idiom": "砰呤嘭唥",
     "idiom2": "乒鈴嘭唥",
+    "w0": {
+      "initial": "b",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ing",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aang",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "aang",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "砰拎棒冷",
+    "idiom2": "乒鈴嘭唥",
+    "w0": {
+      "initial": "b",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ing",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aang",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "aang",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "砰拎棒冷",
+    "idiom2": "砰呤嘭唥",
     "w0": {
       "initial": "b",
       "final": "ing",
@@ -720,6 +1248,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "步步高昇",
+    "idiom2": "步步高升",
+    "w0": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "步步進逼",
     "idiom2": "步步進迫",
     "w0": {
@@ -741,6 +1293,30 @@ const duplicates = [
       "initial": "b",
       "final": "ik",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "搬搬擡擡",
+    "idiom2": "搬搬抬抬",
+    "w0": {
+      "initial": "b",
+      "final": "un",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "un",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
     }
   },
   {
@@ -789,6 +1365,54 @@ const duplicates = [
       "initial": "f",
       "final": "ai",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "搽脂蕩粉",
+    "idiom2": "搽脂盪粉",
+    "w0": {
+      "initial": "c",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ong",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "an",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "產業集群",
+    "idiom2": "產業集羣",
+    "w0": {
+      "initial": "c",
+      "final": "aan",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "ip",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "aap",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
     }
   },
   {
@@ -936,6 +1560,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "親子鑒定",
+    "idiom2": "親子鑑定",
+    "w0": {
+      "initial": "c",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aam",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ing",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "親家兩免",
     "idiom2": "襯家兩免",
     "w0": {
@@ -981,6 +1629,30 @@ const duplicates = [
       "initial": "j",
       "final": "uk",
       "tone": "6"
+    }
+  },
+  {
+    "idiom": "七嘴八舌",
+    "idiom2": "七咀八舌",
+    "w0": {
+      "initial": "c",
+      "final": "at",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "eoi",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "it",
+      "tone": "3"
     }
   },
   {
@@ -1032,6 +1704,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "抽油菸機",
+    "idiom2": "抽油煙機",
+    "w0": {
+      "initial": "c",
+      "final": "au",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ei",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "扯線公仔",
     "idiom2": "扯綫公仔",
     "w0": {
@@ -1077,6 +1773,78 @@ const duplicates = [
       "initial": "j",
       "final": "ung",
       "tone": "6"
+    }
+  },
+  {
+    "idiom": "趨吉避凶",
+    "idiom2": "趨吉避兇",
+    "w0": {
+      "initial": "c",
+      "final": "eoi",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "at",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ei",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ung",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "吹鬚碌眼",
+    "idiom2": "吹鬚睩眼",
+    "w0": {
+      "initial": "c",
+      "final": "eoi",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "ng",
+      "final": "aan",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "春光乍洩",
+    "idiom2": "春光乍泄",
+    "w0": {
+      "initial": "c",
+      "final": "eon",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "gw",
+      "final": "ong",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "aa",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "it",
+      "tone": "3"
     }
   },
   {
@@ -1224,6 +1992,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "千島群島",
+    "idiom2": "千島羣島",
+    "w0": {
+      "initial": "c",
+      "final": "in",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "千謊百計",
+    "idiom2": "千方百計",
+    "w0": {
+      "initial": "c",
+      "final": "in",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ong",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aak",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ai",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "千祈唔好",
+    "idiom2": "千其唔好",
+    "w0": {
+      "initial": "c",
+      "final": "in",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "k",
+      "final": "ei",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ou",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "淺嚐輒止",
     "idiom2": "淺嘗輒止",
     "w0": {
@@ -1268,6 +2108,30 @@ const duplicates = [
     "w3": {
       "initial": "g",
       "final": "ai",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "前車可鑒",
+    "idiom2": "前車可鑑",
+    "w0": {
+      "initial": "c",
+      "final": "in",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "eoi",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "o",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "aam",
       "tone": "3"
     }
   },
@@ -1317,6 +2181,30 @@ const duplicates = [
       "initial": "s",
       "final": "oeng",
       "tone": "2"
+    }
+  },
+  {
+    "idiom": "青紅皂白",
+    "idiom2": "青紅皁白",
+    "w0": {
+      "initial": "c",
+      "final": "ing",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "b",
+      "final": "aak",
+      "tone": "6"
     }
   },
   {
@@ -1512,6 +2400,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "澈頭徹尾",
+    "idiom2": "徹頭徹尾",
+    "w0": {
+      "initial": "c",
+      "final": "it",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "it",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "ei",
+      "tone": "5"
+    }
+  },
+  {
     "idiom": "初歸新婦",
     "idiom2": "初歸心抱",
     "w0": {
@@ -1632,6 +2544,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "初嚟暴到",
+    "idiom2": "初來暴到",
+    "w0": {
+      "initial": "c",
+      "final": "o",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ai",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "初嚟步到",
+    "idiom2": "初來暴到",
+    "w0": {
+      "initial": "c",
+      "final": "o",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ai",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "初嚟步到",
     "idiom2": "初嚟暴到",
     "w0": {
@@ -1652,6 +2612,30 @@ const duplicates = [
     "w3": {
       "initial": "d",
       "final": "ou",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "坐冷板櫈",
+    "idiom2": "坐冷板凳",
+    "w0": {
+      "initial": "c",
+      "final": "o",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "aang",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aan",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ang",
       "tone": "3"
     }
   },
@@ -1752,6 +2736,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "藏污納垢",
+    "idiom2": "藏汙納垢",
+    "w0": {
+      "initial": "c",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "u",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "n",
+      "final": "aap",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "au",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "粗身大細",
     "idiom2": "粗身大勢",
     "w0": {
@@ -1771,6 +2779,30 @@ const duplicates = [
     },
     "w3": {
       "initial": "s",
+      "final": "ai",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "嘈暄巴閉",
+    "idiom2": "嘈喧巴閉",
+    "w0": {
+      "initial": "c",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "yun",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "b",
       "final": "ai",
       "tone": "3"
     }
@@ -1896,6 +2928,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "存心不量",
+    "idiom2": "存心不良",
+    "w0": {
+      "initial": "c",
+      "final": "yun",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "am",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "oeng",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "全神貫注",
     "idiom2": "全神灌注",
     "w0": {
@@ -1920,6 +2976,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "打遊戲機",
+    "idiom2": "打游戲機",
+    "w0": {
+      "initial": "d",
+      "final": "aa",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ei",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "打鑼噉搵",
+    "idiom2": "打鑼咁搵",
+    "w0": {
+      "initial": "d",
+      "final": "aa",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "o",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "am",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "w",
+      "final": "an",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "大澈大悟",
+    "idiom2": "大徹大悟",
+    "w0": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "it",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "",
+      "final": "ng",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "大材小用",
     "idiom2": "大才小用",
     "w0": {
@@ -1940,6 +3068,30 @@ const duplicates = [
     "w3": {
       "initial": "j",
       "final": "ung",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "大衝口站",
+    "idiom2": "大沖口站",
+    "w0": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "au",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "aam",
       "tone": "6"
     }
   },
@@ -2040,6 +3192,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "大放厥辭",
+    "idiom2": "大放厥詞",
+    "w0": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ong",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "k",
+      "final": "yut",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "i",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "大吉利是",
     "idiom2": "大吉利事",
     "w0": {
@@ -2061,6 +3237,30 @@ const duplicates = [
       "initial": "s",
       "final": "i",
       "tone": "6"
+    }
+  },
+  {
+    "idiom": "大喫大喝",
+    "idiom2": "大吃大喝",
+    "w0": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ot",
+      "tone": "3"
     }
   },
   {
@@ -2112,6 +3312,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "大模廝樣",
+    "idiom2": "大模屍樣",
+    "w0": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "oeng",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "大模斯樣",
     "idiom2": "大模屍樣",
     "w0": {
@@ -2136,8 +3360,56 @@ const duplicates = [
     }
   },
   {
+    "idiom": "大模斯樣",
+    "idiom2": "大模廝樣",
+    "w0": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "oeng",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "大無私樣",
     "idiom2": "大模屍樣",
+    "w0": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "oeng",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "大無私樣",
+    "idiom2": "大模廝樣",
     "w0": {
       "initial": "d",
       "final": "aai",
@@ -2256,6 +3528,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "大細老嫩",
+    "idiom2": "大細佬嫩",
+    "w0": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "n",
+      "final": "yun",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "大蛇痾尿",
     "idiom2": "大蛇屙尿",
     "w0": {
@@ -2328,6 +3624,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "大歎特歎",
+    "idiom2": "大嘆特嘆",
+    "w0": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "aan",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ak",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "aan",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "大肚腍耽",
+    "idiom2": "大肚林抌",
+    "w0": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "ou",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "am",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "am",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "大隻纍纍",
     "idiom2": "大隻累累",
     "w0": {
@@ -2348,6 +3692,30 @@ const duplicates = [
     "w3": {
       "initial": "l",
       "final": "eoi",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "擔擔抬抬",
+    "idiom2": "担担擡擡",
+    "w0": {
+      "initial": "d",
+      "final": "aam",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "aam",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "oi",
       "tone": "4"
     }
   },
@@ -2373,6 +3741,54 @@ const duplicates = [
       "initial": "t",
       "final": "oi",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "擔擔擡擡",
+    "idiom2": "擔擔抬抬",
+    "w0": {
+      "initial": "d",
+      "final": "aam",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "aam",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "擔竿山路",
+    "idiom2": "担杆山路",
+    "w0": {
+      "initial": "d",
+      "final": "aam",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "on",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "6"
     }
   },
   {
@@ -2544,6 +3960,126 @@ const duplicates = [
     }
   },
   {
+    "idiom": "單峰駱駝",
+    "idiom2": "單峯駱駝",
+    "w0": {
+      "initial": "d",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ok",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "o",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "單覈細胞",
+    "idiom2": "單核細胞",
+    "w0": {
+      "initial": "d",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "at",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "b",
+      "final": "aau",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "德伏札克",
+    "idiom2": "德伏扎克",
+    "w0": {
+      "initial": "d",
+      "final": "ak",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "uk",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ak",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "德國電訊",
+    "idiom2": "德國電信",
+    "w0": {
+      "initial": "d",
+      "final": "ak",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "gw",
+      "final": "ok",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "in",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "eon",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "德克薩斯",
+    "idiom2": "得克薩斯",
+    "w0": {
+      "initial": "d",
+      "final": "ak",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ak",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "得意趣致",
     "idiom2": "得意趣緻",
     "w0": {
@@ -2592,30 +4128,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "得唔得架",
-    "idiom2": "得唔得㗎",
-    "w0": {
-      "initial": "d",
-      "final": "ak",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "d",
-      "final": "ak",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "aa",
-      "tone": "3"
-    }
-  },
-  {
     "idiom": "揼心揼肺",
     "idiom2": "抌心抌肺",
     "w0": {
@@ -2637,6 +4149,30 @@ const duplicates = [
       "initial": "f",
       "final": "ai",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "登峰造極",
+    "idiom2": "登峯造極",
+    "w0": {
+      "initial": "d",
+      "final": "ang",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "ou",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ik",
+      "tone": "6"
     }
   },
   {
@@ -2760,6 +4296,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "對衝基金",
+    "idiom2": "對沖基金",
+    "w0": {
+      "initial": "d",
+      "final": "eoi",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "am",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "對我嚟講",
+    "idiom2": "對我來講",
+    "w0": {
+      "initial": "d",
+      "final": "eoi",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "ng",
+      "final": "o",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ai",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ong",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "的的骰骰",
     "idiom2": "的的式式",
     "w0": {
@@ -2805,6 +4389,54 @@ const duplicates = [
       "initial": "g",
       "final": "on",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "迪士尼線",
+    "idiom2": "迪士尼綫",
+    "w0": {
+      "initial": "d",
+      "final": "ik",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "i",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "n",
+      "final": "ei",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "in",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "掂過轆蔗",
+    "idiom2": "掂過碌蔗",
+    "w0": {
+      "initial": "d",
+      "final": "im",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "gw",
+      "final": "o",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "e",
+      "tone": "3"
     }
   },
   {
@@ -2856,6 +4488,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "捵牀捵席",
+    "idiom2": "䠄牀䠄席",
+    "w0": {
+      "initial": "d",
+      "final": "in",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "in",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ek",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "捵牀捵席",
+    "idiom2": "典牀典蓆",
+    "w0": {
+      "initial": "d",
+      "final": "in",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "in",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ek",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "捵牀捵蓆",
     "idiom2": "䠄牀䠄席",
     "w0": {
@@ -2904,6 +4584,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "捵牀捵蓆",
+    "idiom2": "捵牀捵席",
+    "w0": {
+      "initial": "d",
+      "final": "in",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "in",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ek",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "痶牀痶席",
     "idiom2": "䠄牀䠄席",
     "w0": {
@@ -2930,6 +4634,30 @@ const duplicates = [
   {
     "idiom": "痶牀痶席",
     "idiom2": "典牀典蓆",
+    "w0": {
+      "initial": "d",
+      "final": "in",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "in",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ek",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "痶牀痶席",
+    "idiom2": "捵牀捵席",
     "w0": {
       "initial": "d",
       "final": "in",
@@ -3144,6 +4872,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "定過擡油",
+    "idiom2": "定過抬油",
+    "w0": {
+      "initial": "d",
+      "final": "ing",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "gw",
+      "final": "o",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "au",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "喋血雙雄",
+    "idiom2": "喋血雙紅",
+    "w0": {
+      "initial": "d",
+      "final": "ip",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "yut",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "oeng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ung",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "疊埋心水",
     "idiom2": "叠埋心水",
     "w0": {
@@ -3168,8 +4944,104 @@ const duplicates = [
     }
   },
   {
+    "idiom": "疊手疊腳",
+    "idiom2": "叠手叠腳",
+    "w0": {
+      "initial": "d",
+      "final": "ip",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ip",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "oek",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "刁僑扭擰",
+    "idiom2": "丟橋扭擰",
+    "w0": {
+      "initial": "d",
+      "final": "iu",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "k",
+      "final": "iu",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "n",
+      "final": "au",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "n",
+      "final": "ing",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "刁喬扭擰",
+    "idiom2": "丟橋扭擰",
+    "w0": {
+      "initial": "d",
+      "final": "iu",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "k",
+      "final": "iu",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "n",
+      "final": "au",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "n",
+      "final": "ing",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "刁喬扭擰",
     "idiom2": "刁僑扭擰",
+    "w0": {
+      "initial": "d",
+      "final": "iu",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "k",
+      "final": "iu",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "n",
+      "final": "au",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "n",
+      "final": "ing",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "刁橋扭擰",
+    "idiom2": "丟橋扭擰",
     "w0": {
       "initial": "d",
       "final": "iu",
@@ -3528,6 +5400,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "袋袋平安",
+    "idiom2": "代代平安",
+    "w0": {
+      "initial": "d",
+      "final": "oi",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "oi",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "p",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "o",
+      "final": "n",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "度身訂做",
     "idiom2": "度身定做",
     "w0": {
@@ -3600,6 +5496,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "都繫喺度",
+    "idiom2": "都係喺度",
+    "w0": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ai",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "ai",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "倒吊砂煲",
     "idiom2": "倒吊沙煲",
     "w0": {
@@ -3620,6 +5540,30 @@ const duplicates = [
     "w3": {
       "initial": "b",
       "final": "ou",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "度人昇仙",
+    "idiom2": "導人升仙",
+    "w0": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "in",
       "tone": "1"
     }
   },
@@ -3912,6 +5856,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "花花碌碌",
+    "idiom2": "花花睩睩",
+    "w0": {
+      "initial": "f",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "uk",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "花哩花碌",
     "idiom2": "花呢花碌",
     "w0": {
@@ -4008,6 +5976,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "旛竿燈籠",
+    "idiom2": "幡杆燈籠",
+    "w0": {
+      "initial": "f",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "on",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ang",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ung",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "旛竿燈籠",
+    "idiom2": "幡竿燈籠",
+    "w0": {
+      "initial": "f",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "on",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ang",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ung",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "翻然悔悟",
     "idiom2": "幡然悔悟",
     "w0": {
@@ -4056,6 +6072,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "反反覆覆",
+    "idiom2": "反反複複",
+    "w0": {
+      "initial": "f",
+      "final": "aan",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "aan",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "f",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "uk",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "返璞歸真",
     "idiom2": "反璞歸真",
     "w0": {
@@ -4076,6 +6116,30 @@ const duplicates = [
     "w3": {
       "initial": "z",
       "final": "an",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "飯氣攻心",
+    "idiom2": "飯戲攻心",
+    "w0": {
+      "initial": "f",
+      "final": "aan",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "am",
       "tone": "1"
     }
   },
@@ -4248,6 +6312,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "法利賽人",
+    "idiom2": "法利塞人",
+    "w0": {
+      "initial": "f",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "oi",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "廢事睬你",
     "idiom2": "廢事啋你",
     "w0": {
@@ -4392,6 +6480,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "分甘同味",
+    "idiom2": "分柑同味",
+    "w0": {
+      "initial": "f",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "am",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "ei",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "憤憤不平",
+    "idiom2": "忿忿不平",
+    "w0": {
+      "initial": "f",
+      "final": "an",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "an",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "p",
+      "final": "ing",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "飛短留長",
+    "idiom2": "蜚短流長",
+    "w0": {
+      "initial": "f",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "yun",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "au",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "oeng",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "非分之想",
     "idiom2": "非份之想",
     "w0": {
@@ -4461,6 +6621,54 @@ const duplicates = [
       "initial": "n",
       "final": "aai",
       "tone": "5"
+    }
+  },
+  {
+    "idiom": "飛砂走石",
+    "idiom2": "飛沙走石",
+    "w0": {
+      "initial": "f",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "au",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "ek",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "飛狐外傳",
+    "idiom2": "非狐外傳",
+    "w0": {
+      "initial": "f",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "u",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "ng",
+      "final": "oi",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "yun",
+      "tone": "2"
     }
   },
   {
@@ -4656,27 +6864,99 @@ const duplicates = [
     }
   },
   {
-    "idiom": "庫克群島",
-    "idiom2": "庫克羣島",
+    "idiom": "虎門硝煙",
+    "idiom2": "虎門燒煙",
     "w0": {
       "initial": "f",
       "final": "u",
-      "tone": "3"
+      "tone": "2"
     },
     "w1": {
-      "initial": "h",
-      "final": "ak",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "kw",
-      "final": "an",
+      "initial": "m",
+      "final": "un",
       "tone": "4"
     },
+    "w2": {
+      "initial": "s",
+      "final": "iu",
+      "tone": "1"
+    },
     "w3": {
-      "initial": "d",
-      "final": "ou",
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "虎門銷煙",
+    "idiom2": "虎門燒煙",
+    "w0": {
+      "initial": "f",
+      "final": "u",
       "tone": "2"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "un",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "iu",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "虎門銷煙",
+    "idiom2": "虎門硝煙",
+    "w0": {
+      "initial": "f",
+      "final": "u",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "un",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "iu",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "俯首貼耳",
+    "idiom2": "俯首帖耳",
+    "w0": {
+      "initial": "f",
+      "final": "u",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "ip",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "i",
+      "tone": "5"
     }
   },
   {
@@ -4701,6 +6981,30 @@ const duplicates = [
       "initial": "l",
       "final": "eoi",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "灰飛菸滅",
+    "idiom2": "灰飛煙滅",
+    "w0": {
+      "initial": "f",
+      "final": "ui",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "it",
+      "tone": "6"
     }
   },
   {
@@ -4800,6 +7104,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "烽菸四起",
+    "idiom2": "烽煙四起",
+    "w0": {
+      "initial": "f",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "ei",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "風雨飄搖",
     "idiom2": "風雨漂搖",
     "w0": {
@@ -4821,6 +7149,30 @@ const duplicates = [
       "initial": "j",
       "final": "iu",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "豐泰橫路",
+    "idiom2": "豐太橫路",
+    "w0": {
+      "initial": "f",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "aai",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "w",
+      "final": "aang",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "6"
     }
   },
   {
@@ -4968,6 +7320,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "街坊街里",
+    "idiom2": "街坊街裏",
+    "w0": {
+      "initial": "g",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ong",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "隔籬隣舎",
+    "idiom2": "隔籬鄰舍",
+    "w0": {
+      "initial": "g",
+      "final": "aak",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "eon",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "e",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "隔離鄰舍",
+    "idiom2": "隔籬鄰舍",
+    "w0": {
+      "initial": "g",
+      "final": "aak",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "eon",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "e",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "隔離鄰舍",
     "idiom2": "隔籬隣舎",
     "w0": {
@@ -4989,6 +7413,30 @@ const duplicates = [
       "initial": "s",
       "final": "e",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "隔三差五",
+    "idiom2": "隔三叉五",
+    "w0": {
+      "initial": "g",
+      "final": "aak",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "aam",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "",
+      "final": "ng",
+      "tone": "5"
     }
   },
   {
@@ -5400,6 +7848,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "鷄毛鴨血",
+    "idiom2": "雞毛鴨血",
+    "w0": {
+      "initial": "g",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "a",
+      "final": "ap",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "yut",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "鷄手鴨腳",
+    "idiom2": "雞手鴨腳",
+    "w0": {
+      "initial": "g",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "a",
+      "final": "ap",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "oek",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "鷄同鴨講",
+    "idiom2": "雞同鴨講",
+    "w0": {
+      "initial": "g",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "a",
+      "final": "ap",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ong",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "金盤洗手",
     "idiom2": "金盆洗手",
     "w0": {
@@ -5421,6 +7941,126 @@ const duplicates = [
       "initial": "s",
       "final": "au",
       "tone": "2"
+    }
+  },
+  {
+    "idiom": "金砂街道",
+    "idiom2": "金沙街道",
+    "w0": {
+      "initial": "g",
+      "final": "am",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "金蟬脫殼",
+    "idiom2": "金蟬脫殻",
+    "w0": {
+      "initial": "g",
+      "final": "am",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "im",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "yut",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ok",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "金枝玉葉",
+    "idiom2": "金枝慾孽",
+    "w0": {
+      "initial": "g",
+      "final": "am",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "ip",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "噉重得掂",
+    "idiom2": "噉仲得掂",
+    "w0": {
+      "initial": "g",
+      "final": "am",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "ung",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ak",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "im",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "禁止吸菸",
+    "idiom2": "禁止吸煙",
+    "w0": {
+      "initial": "g",
+      "final": "am",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "k",
+      "final": "ap",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
     }
   },
   {
@@ -5469,6 +8109,30 @@ const duplicates = [
       "initial": "c",
       "final": "au",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "亙古以來",
+    "idiom2": "亘古以來",
+    "w0": {
+      "initial": "g",
+      "final": "ang",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "u",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "i",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "oi",
+      "tone": "4"
     }
   },
   {
@@ -5688,78 +8352,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "嘰嘰趷趷",
-    "idiom2": "嘰嘰咭咭",
-    "w0": {
-      "initial": "g",
-      "final": "i",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "g",
-      "final": "i",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "g",
-      "final": "at",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "at",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "嘰嘰趷趷",
-    "idiom2": "嘰嘰屹屹",
-    "w0": {
-      "initial": "g",
-      "final": "i",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "g",
-      "final": "i",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "g",
-      "final": "at",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "at",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "嘰嘰趷趷",
-    "idiom2": "嘰嘰訖訖",
-    "w0": {
-      "initial": "g",
-      "final": "i",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "g",
-      "final": "i",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "g",
-      "final": "at",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "at",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "齮齮齕齕",
     "idiom2": "嘰嘰咭咭",
     "w0": {
@@ -5832,27 +8424,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "齮齮齕齕",
-    "idiom2": "嘰嘰趷趷",
+    "idiom": "見風駛舵",
+    "idiom2": "見風使舵",
     "w0": {
       "initial": "g",
-      "final": "i",
-      "tone": "4"
+      "final": "in",
+      "tone": "3"
     },
     "w1": {
-      "initial": "g",
-      "final": "i",
+      "initial": "f",
+      "final": "ung",
       "tone": "1"
     },
     "w2": {
-      "initial": "g",
-      "final": "at",
-      "tone": "6"
+      "initial": "s",
+      "final": "ai",
+      "tone": "2"
     },
     "w3": {
-      "initial": "g",
-      "final": "at",
-      "tone": "6"
+      "initial": "t",
+      "final": "o",
+      "tone": "4"
     }
   },
   {
@@ -5925,6 +8517,30 @@ const duplicates = [
       "initial": "z",
       "final": "ok",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "哥打巴魯",
+    "idiom2": "哥打峇魯",
+    "w0": {
+      "initial": "g",
+      "final": "o",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "aa",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "5"
     }
   },
   {
@@ -6044,6 +8660,126 @@ const duplicates = [
     "w3": {
       "initial": "h",
       "final": "o",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "幹冬溼年",
+    "idiom2": "乾冬溼年",
+    "w0": {
+      "initial": "g",
+      "final": "on",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "ap",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "n",
+      "final": "in",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "乾手淨腳",
+    "idiom2": "乾手凈腳",
+    "w0": {
+      "initial": "g",
+      "final": "on",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "eng",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "oek",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "葛飾北齋",
+    "idiom2": "葛飾北斎",
+    "w0": {
+      "initial": "g",
+      "final": "ot",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ik",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ak",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "aai",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "高爾機體",
+    "idiom2": "高爾基體",
+    "w0": {
+      "initial": "g",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "i",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "ai",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "高擡貴手",
+    "idiom2": "高抬貴手",
+    "w0": {
+      "initial": "g",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "gw",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "au",
       "tone": "2"
     }
   },
@@ -6168,6 +8904,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "局促不安",
+    "idiom2": "侷促不安",
+    "w0": {
+      "initial": "g",
+      "final": "uk",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "o",
+      "final": "n",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "跼促不安",
+    "idiom2": "侷促不安",
+    "w0": {
+      "initial": "g",
+      "final": "uk",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "o",
+      "final": "n",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "跼促不安",
+    "idiom2": "局促不安",
+    "w0": {
+      "initial": "g",
+      "final": "uk",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "o",
+      "final": "n",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "冠絕群倫",
     "idiom2": "冠絕羣倫",
     "w0": {
@@ -6192,6 +9000,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "宮寶雞丁",
+    "idiom2": "宮保雞丁",
+    "w0": {
+      "initial": "g",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ing",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "供出同夥",
     "idiom2": "供出同伙",
     "w0": {
@@ -6212,6 +9044,54 @@ const duplicates = [
     "w3": {
       "initial": "f",
       "final": "o",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "攻城略地",
+    "idiom2": "攻城掠地",
+    "w0": {
+      "initial": "g",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "oek",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ei",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "歸根到柢",
+    "idiom2": "歸根到底",
+    "w0": {
+      "initial": "gw",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "an",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ai",
       "tone": "2"
     }
   },
@@ -6312,6 +9192,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "貴城街道",
+    "idiom2": "桂城街道",
+    "w0": {
+      "initial": "gw",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "君臨天下",
+    "idiom2": "君林天下",
+    "w0": {
+      "initial": "gw",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "am",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "in",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "滾水熝腳",
     "idiom2": "滾水淥腳",
     "w0": {
@@ -6333,6 +9261,78 @@ const duplicates = [
       "initial": "g",
       "final": "oek",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "果洲群島",
+    "idiom2": "果洲羣島",
+    "w0": {
+      "initial": "gw",
+      "final": "o",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "au",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "過眼雲菸",
+    "idiom2": "過眼雲煙",
+    "w0": {
+      "initial": "gw",
+      "final": "o",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "ng",
+      "final": "aan",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "w",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "光邊竹蓆",
+    "idiom2": "光邊竹席",
+    "w0": {
+      "initial": "gw",
+      "final": "ong",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "in",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ek",
+      "tone": "6"
     }
   },
   {
@@ -6480,6 +9480,126 @@ const duplicates = [
     }
   },
   {
+    "idiom": "下杷輕輕",
+    "idiom2": "下巴輕輕",
+    "w0": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "p",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "eng",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "下杷輕輕",
+    "idiom2": "下扒輕輕",
+    "w0": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "p",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "eng",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "下爬輕輕",
+    "idiom2": "下巴輕輕",
+    "w0": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "p",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "eng",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "下爬輕輕",
+    "idiom2": "下扒輕輕",
+    "w0": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "p",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "eng",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "下爬輕輕",
+    "idiom2": "下杷輕輕",
+    "w0": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "p",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "eng",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "夏威夷裇",
     "idiom2": "夏威夷恤",
     "w0": {
@@ -6501,6 +9621,54 @@ const duplicates = [
       "initial": "s",
       "final": "eot",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "蠏莊公路",
+    "idiom2": "蟹莊公路",
+    "w0": {
+      "initial": "h",
+      "final": "aai",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "ong",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "黑口黑麪",
+    "idiom2": "黑口黑面",
+    "w0": {
+      "initial": "h",
+      "final": "aak",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "aak",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "in",
+      "tone": "6"
     }
   },
   {
@@ -6528,6 +9696,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "鹹豐嗰年",
+    "idiom2": "咸豐嗰年",
+    "w0": {
+      "initial": "h",
+      "final": "aam",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "o",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "n",
+      "final": "in",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "鹹魚返生",
     "idiom2": "鹹魚翻生",
     "w0": {
@@ -6548,6 +9740,30 @@ const duplicates = [
     "w3": {
       "initial": "s",
       "final": "aang",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "鹹魚返身",
+    "idiom2": "鹹魚翻身",
+    "w0": {
+      "initial": "h",
+      "final": "aam",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "yu",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "f",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "an",
       "tone": "1"
     }
   },
@@ -6672,6 +9888,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "姣思扽㞘",
+    "idiom2": "姣屍扽㞘",
+    "w0": {
+      "initial": "h",
+      "final": "aau",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "an",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "uk",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "姣思扽㞘",
+    "idiom2": "姣屍扽督",
+    "w0": {
+      "initial": "h",
+      "final": "aau",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "an",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "uk",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "姣思扽㞘",
+    "idiom2": "姣屍燉篤",
+    "w0": {
+      "initial": "h",
+      "final": "aau",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "an",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "uk",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "閪口閪面",
     "idiom2": "㞓口㞓面",
     "w0": {
@@ -6693,30 +9981,6 @@ const duplicates = [
       "initial": "m",
       "final": "in",
       "tone": "6"
-    }
-  },
-  {
-    "idiom": "係乜嚟架",
-    "idiom2": "係乜嚟㗎",
-    "w0": {
-      "initial": "h",
-      "final": "ai",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "at",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "l",
-      "final": "ai",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "aa",
-      "tone": "3"
     }
   },
   {
@@ -6816,54 +10080,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "撼頭埋牆",
-    "idiom2": "坎頭埋牆",
-    "w0": {
-      "initial": "h",
-      "final": "am",
-      "tone": "2"
-    },
-    "w1": {
-      "initial": "t",
-      "final": "au",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "m",
-      "final": "aai",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "c",
-      "final": "oeng",
-      "tone": "5"
-    }
-  },
-  {
-    "idiom": "撼頭埋牆",
-    "idiom2": "扻頭埋牆",
-    "w0": {
-      "initial": "h",
-      "final": "am",
-      "tone": "2"
-    },
-    "w1": {
-      "initial": "t",
-      "final": "au",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "m",
-      "final": "aai",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "c",
-      "final": "oeng",
-      "tone": "5"
-    }
-  },
-  {
     "idiom": "恨死隔離",
     "idiom2": "恨死隔籬",
     "w0": {
@@ -6885,6 +10101,54 @@ const duplicates = [
       "initial": "l",
       "final": "ei",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "恒安國際",
+    "idiom2": "恆安國際",
+    "w0": {
+      "initial": "h",
+      "final": "ang",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "o",
+      "final": "n",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "gw",
+      "final": "ok",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ai",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "恒生大學",
+    "idiom2": "恆生大學",
+    "w0": {
+      "initial": "h",
+      "final": "ang",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ang",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ok",
+      "tone": "6"
     }
   },
   {
@@ -6936,6 +10200,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "覈子武器",
+    "idiom2": "核子武器",
+    "w0": {
+      "initial": "h",
+      "final": "at",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "覈子戰爭",
+    "idiom2": "核子戰爭",
+    "w0": {
+      "initial": "h",
+      "final": "at",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "in",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ang",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "口同鼻詏",
     "idiom2": "口同鼻拗",
     "w0": {
@@ -6956,6 +10268,30 @@ const duplicates = [
     "w3": {
       "initial": "a",
       "final": "au",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "喉幹頸渴",
+    "idiom2": "喉乾頸渴",
+    "w0": {
+      "initial": "h",
+      "final": "au",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "on",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "eng",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ot",
       "tone": "3"
     }
   },
@@ -7032,6 +10368,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "稀奇古怪",
+    "idiom2": "希奇古怪",
+    "w0": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "k",
+      "final": "ei",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "u",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "gw",
+      "final": "aai",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "希帕提婭",
+    "idiom2": "希帕提亞",
+    "w0": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "p",
+      "final": "aak",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "ai",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "豈有此理",
     "idiom2": "喜有此履",
     "w0": {
@@ -7056,6 +10440,174 @@ const duplicates = [
     }
   },
   {
+    "idiom": "喫啞巴虧",
+    "idiom2": "吃啞巴虧",
+    "w0": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "a",
+      "final": "a",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "kw",
+      "final": "ai",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "喫閉門羹",
+    "idiom2": "吃閉門羹",
+    "w0": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "un",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ang",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "喫後悔藥",
+    "idiom2": "吃後悔藥",
+    "w0": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "au",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "f",
+      "final": "ui",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "oek",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "喫喝嫖賭",
+    "idiom2": "吃喝嫖賭",
+    "w0": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ot",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "p",
+      "final": "iu",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "喫喝玩樂",
+    "idiom2": "吃喝玩樂",
+    "w0": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ot",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "w",
+      "final": "un",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ok",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "喫裏扒外",
+    "idiom2": "吃裏扒外",
+    "w0": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "eoi",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "p",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "ng",
+      "final": "oi",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "喫裏爬外",
+    "idiom2": "吃裏扒外",
+    "w0": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "eoi",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "p",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "ng",
+      "final": "oi",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "喫裏爬外",
     "idiom2": "喫裏扒外",
     "w0": {
@@ -7076,6 +10628,54 @@ const duplicates = [
     "w3": {
       "initial": "ng",
       "final": "oi",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "墟巴嘈閉",
+    "idiom2": "圩巴嘈閉",
+    "w0": {
+      "initial": "h",
+      "final": "eoi",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "b",
+      "final": "ai",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "虛虛陷陷",
+    "idiom2": "墟墟冚冚",
+    "w0": {
+      "initial": "h",
+      "final": "eoi",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "eoi",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "am",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "am",
       "tone": "6"
     }
   },
@@ -7344,6 +10944,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "僥幸心理",
+    "idiom2": "僥倖心理",
+    "w0": {
+      "initial": "h",
+      "final": "iu",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ang",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "am",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "香港電臺",
+    "idiom2": "香港電台",
+    "w0": {
+      "initial": "h",
+      "final": "oeng",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ong",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "in",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "開發週期",
     "idiom2": "開發周期",
     "w0": {
@@ -7365,6 +11013,54 @@ const duplicates = [
       "initial": "k",
       "final": "ei",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "開曼群島",
+    "idiom2": "開曼羣島",
+    "w0": {
+      "initial": "h",
+      "final": "oi",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "aan",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "開誠布公",
+    "idiom2": "開誠佈公",
+    "w0": {
+      "initial": "h",
+      "final": "oi",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ung",
+      "tone": "1"
     }
   },
   {
@@ -7461,6 +11157,78 @@ const duplicates = [
       "initial": "z",
       "final": "e",
       "tone": "2"
+    }
+  },
+  {
+    "idiom": "好喫懶做",
+    "idiom2": "好吃懶做",
+    "w0": {
+      "initial": "h",
+      "final": "ou",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "aan",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "皓齒硃脣",
+    "idiom2": "皓齒朱脣",
+    "w0": {
+      "initial": "h",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "i",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "yu",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "eon",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "哭喪著臉",
+    "idiom2": "哭喪着臉",
+    "w0": {
+      "initial": "h",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ong",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "oek",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "im",
+      "tone": "5"
     }
   },
   {
@@ -7608,6 +11376,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "鬨堂大笑",
+    "idiom2": "哄堂大笑",
+    "w0": {
+      "initial": "h",
+      "final": "ung",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "iu",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "鴻福齊天",
     "idiom2": "洪福齊天",
     "w0": {
@@ -7629,30 +11421,6 @@ const duplicates = [
       "initial": "t",
       "final": "in",
       "tone": "1"
-    }
-  },
-  {
-    "idiom": "廿文廿武",
-    "idiom2": "也文也武",
-    "w0": {
-      "initial": "j",
-      "final": "aa",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "an",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "aa",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "5"
     }
   },
   {
@@ -7704,6 +11472,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "殷鑒不遠",
+    "idiom2": "殷鑑不遠",
+    "w0": {
+      "initial": "j",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "aam",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "5"
+    }
+  },
+  {
     "idiom": "人敆人緣",
     "idiom2": "人夾人緣",
     "w0": {
@@ -7725,6 +11517,54 @@ const duplicates = [
       "initial": "j",
       "final": "yun",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "人工授精",
+    "idiom2": "人工受精",
+    "w0": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "au",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ing",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "人菸稀少",
+    "idiom2": "人煙稀少",
+    "w0": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "iu",
+      "tone": "2"
     }
   },
   {
@@ -8040,6 +11880,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "一飛衝天",
+    "idiom2": "一飛沖天",
+    "w0": {
+      "initial": "j",
+      "final": "at",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "in",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "一拮就穿",
     "idiom2": "一㓤就穿",
     "w0": {
@@ -8157,6 +12021,54 @@ const duplicates = [
       "initial": "s",
       "final": "ap",
       "tone": "6"
+    }
+  },
+  {
+    "idiom": "一岩一窟",
+    "idiom2": "一岩一忽",
+    "w0": {
+      "initial": "j",
+      "final": "at",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "ng",
+      "final": "aam",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "at",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "一巖一窟",
+    "idiom2": "一岩一忽",
+    "w0": {
+      "initial": "j",
+      "final": "at",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "ng",
+      "final": "aam",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "at",
+      "tone": "1"
     }
   },
   {
@@ -8352,6 +12264,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "一式貳份",
+    "idiom2": "一式二份",
+    "w0": {
+      "initial": "j",
+      "final": "at",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ik",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "i",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "an",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "一相情願",
     "idiom2": "一廂情願",
     "w0": {
@@ -8397,6 +12333,30 @@ const duplicates = [
       "initial": "c",
       "final": "in",
       "tone": "2"
+    }
+  },
+  {
+    "idiom": "一箭雙鵰",
+    "idiom2": "一箭雙雕",
+    "w0": {
+      "initial": "j",
+      "final": "at",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "in",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "oeng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "iu",
+      "tone": "1"
     }
   },
   {
@@ -8493,6 +12453,30 @@ const duplicates = [
       "initial": "l",
       "final": "am",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "優遊自在",
+    "idiom2": "優悠自在",
+    "w0": {
+      "initial": "j",
+      "final": "au",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "i",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "oi",
+      "tone": "6"
     }
   },
   {
@@ -8760,6 +12744,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "油甘埔站",
+    "idiom2": "油柑埔站",
+    "w0": {
+      "initial": "j",
+      "final": "au",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "am",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "aam",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "有幾手野",
+    "idiom2": "有幾手嘢",
+    "w0": {
+      "initial": "j",
+      "final": "au",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ei",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "e",
+      "tone": "5"
+    }
+  },
+  {
     "idiom": "有形有款",
     "idiom2": "有型有款",
     "w0": {
@@ -8781,6 +12813,54 @@ const duplicates = [
       "initial": "f",
       "final": "un",
       "tone": "2"
+    }
+  },
+  {
+    "idiom": "有緣無分",
+    "idiom2": "有緣無份",
+    "w0": {
+      "initial": "j",
+      "final": "au",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "an",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "有稜有角",
+    "idiom2": "有棱有角",
+    "w0": {
+      "initial": "j",
+      "final": "au",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "au",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ok",
+      "tone": "3"
     }
   },
   {
@@ -8856,6 +12936,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "惹是惹非",
+    "idiom2": "惹事惹非",
+    "w0": {
+      "initial": "j",
+      "final": "e",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "i",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "e",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "ei",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "惹是生非",
+    "idiom2": "惹事生非",
+    "w0": {
+      "initial": "j",
+      "final": "e",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "i",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "ang",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "ei",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "咿咿挹挹",
     "idiom2": "咿咿咠咠",
     "w0": {
@@ -8880,8 +13008,104 @@ const duplicates = [
     }
   },
   {
+    "idiom": "咿咿揖揖",
+    "idiom2": "咿咿咠咠",
+    "w0": {
+      "initial": "j",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "ap",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "ap",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "咿咿揖揖",
+    "idiom2": "咿咿挹挹",
+    "w0": {
+      "initial": "j",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "ap",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "ap",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "咿咿喐喐",
     "idiom2": "依依郁郁",
+    "w0": {
+      "initial": "j",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "移移㤢㤢",
+    "idiom2": "依依郁郁",
+    "w0": {
+      "initial": "j",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "移移㤢㤢",
+    "idiom2": "咿咿喐喐",
     "w0": {
       "initial": "j",
       "final": "i",
@@ -9048,6 +13272,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "依娃格蓮",
+    "idiom2": "伊娃格蓮",
+    "w0": {
+      "initial": "j",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aak",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "in",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "移情別戀",
+    "idiom2": "疑情別戀",
+    "w0": {
+      "initial": "j",
+      "final": "i",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "it",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "yun",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "咦咿哽哽",
+    "idiom2": "咦咦哽哽",
+    "w0": {
+      "initial": "j",
+      "final": "i",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "a",
+      "final": "ng",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "a",
+      "final": "ng",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "咦咿哦哦",
     "idiom2": "依依鵝鵝",
     "w0": {
@@ -9120,6 +13416,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "異度空間",
+    "idiom2": "二度空間",
+    "w0": {
+      "initial": "j",
+      "final": "i",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "aan",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "義正辭嚴",
     "idiom2": "義正詞嚴",
     "w0": {
@@ -9144,8 +13464,152 @@ const duplicates = [
     }
   },
   {
+    "idiom": "腌尖麻米",
+    "idiom2": "㤿尖麻米",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "ai",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "醃尖麻米",
+    "idiom2": "㤿尖麻米",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "ai",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "醃尖麻米",
+    "idiom2": "腌尖麻米",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "ai",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "㤿憸腥悶",
+    "idiom2": "㤿尖腥悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "奄尖聲悶",
+    "idiom2": "㤿尖腥悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "奄尖聲悶",
     "idiom2": "㤿憸腥悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "淹尖聲悶",
+    "idiom2": "㤿尖腥悶",
     "w0": {
       "initial": "j",
       "final": "im",
@@ -9194,6 +13658,30 @@ const duplicates = [
   {
     "idiom": "淹尖聲悶",
     "idiom2": "奄尖聲悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "腌尖聲悶",
+    "idiom2": "㤿尖腥悶",
     "w0": {
       "initial": "j",
       "final": "im",
@@ -9266,6 +13754,30 @@ const duplicates = [
   {
     "idiom": "腌尖聲悶",
     "idiom2": "淹尖聲悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "腌尖腥悶",
+    "idiom2": "㤿尖腥悶",
     "w0": {
       "initial": "j",
       "final": "im",
@@ -9362,6 +13874,30 @@ const duplicates = [
   {
     "idiom": "腌尖腥悶",
     "idiom2": "腌尖聲悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "醃尖聲悶",
+    "idiom2": "㤿尖腥悶",
     "w0": {
       "initial": "j",
       "final": "im",
@@ -9482,6 +14018,198 @@ const duplicates = [
   {
     "idiom": "醃尖聲悶",
     "idiom2": "腌尖腥悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "醃尖腥悶",
+    "idiom2": "㤿尖腥悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "醃尖腥悶",
+    "idiom2": "㤿憸腥悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "醃尖腥悶",
+    "idiom2": "奄尖聲悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "醃尖腥悶",
+    "idiom2": "淹尖聲悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "醃尖腥悶",
+    "idiom2": "腌尖聲悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "醃尖腥悶",
+    "idiom2": "腌尖腥悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "醃尖腥悶",
+    "idiom2": "醃尖聲悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "醃臢腥悶",
+    "idiom2": "㤿尖腥悶",
     "w0": {
       "initial": "j",
       "final": "im",
@@ -9648,6 +14376,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "醃臢腥悶",
+    "idiom2": "醃尖腥悶",
+    "w0": {
+      "initial": "j",
+      "final": "im",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "im",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "掩掩揚揚",
     "idiom2": "掩掩抰抰",
     "w0": {
@@ -9741,6 +14493,78 @@ const duplicates = [
       "initial": "j",
       "final": "i",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "形影相弔",
+    "idiom2": "形影相吊",
+    "w0": {
+      "initial": "j",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "ing",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "oeng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "iu",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "齧齒動物",
+    "idiom2": "嚙齒動物",
+    "w0": {
+      "initial": "j",
+      "final": "it",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "i",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ung",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "at",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "邀邀擁擁",
+    "idiom2": "邀邀恿恿",
+    "w0": {
+      "initial": "j",
+      "final": "iu",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "iu",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "ung",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "ung",
+      "tone": "2"
     }
   },
   {
@@ -9888,6 +14712,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "喐身喐勢",
+    "idiom2": "㤢身㤢勢",
+    "w0": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "an",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "郁身郁勢",
+    "idiom2": "㤢身㤢勢",
+    "w0": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "an",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "郁身郁勢",
     "idiom2": "喐身喐勢",
     "w0": {
@@ -9908,6 +14780,54 @@ const duplicates = [
     "w3": {
       "initial": "s",
       "final": "ai",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "喐手喐腳",
+    "idiom2": "㤢手㤢腳",
+    "w0": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "oek",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "郁手郁腳",
+    "idiom2": "㤢手㤢腳",
+    "w0": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "oek",
       "tone": "3"
     }
   },
@@ -10104,6 +15024,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "用戶界面",
+    "idiom2": "用戶介面",
+    "w0": {
+      "initial": "j",
+      "final": "ung",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "u",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aai",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "in",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "迂迴曲折",
     "idiom2": "迂回曲折",
     "w0": {
@@ -10176,6 +15120,126 @@ const duplicates = [
     }
   },
   {
+    "idiom": "禹王臺區",
+    "idiom2": "禹王台區",
+    "w0": {
+      "initial": "j",
+      "final": "yu",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "k",
+      "final": "eoi",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "紈袴子弟",
+    "idiom2": "紈絝子弟",
+    "w0": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "u",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ai",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "沿江街道",
+    "idiom2": "元崗街道",
+    "w0": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ong",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "原覈細胞",
+    "idiom2": "原核細胞",
+    "w0": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "at",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "b",
+      "final": "aau",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "源源本本",
+    "idiom2": "原原本本",
+    "w0": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "un",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "b",
+      "final": "un",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "越描越黑",
     "idiom2": "愈描愈黑",
     "w0": {
@@ -10196,6 +15260,78 @@ const duplicates = [
     "w3": {
       "initial": "h",
       "final": "ak",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "卡布奇諾",
+    "idiom2": "卡布其諾",
+    "w0": {
+      "initial": "k",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "k",
+      "final": "ei",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "n",
+      "final": "ok",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "卡爾紮伊",
+    "idiom2": "卡爾扎伊",
+    "w0": {
+      "initial": "k",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "i",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "i",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "擒高搲低",
+    "idiom2": "擒高挖低",
+    "w0": {
+      "initial": "k",
+      "final": "am",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "w",
+      "final": "aa",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ai",
       "tone": "1"
     }
   },
@@ -10245,6 +15381,30 @@ const duplicates = [
       "initial": "f",
       "final": "an",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "棋逢敵手",
+    "idiom2": "奇逢敵手",
+    "w0": {
+      "initial": "k",
+      "final": "ei",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ik",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
     }
   },
   {
@@ -10440,6 +15600,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "喬戈里峰",
+    "idiom2": "喬戈里峯",
+    "w0": {
+      "initial": "k",
+      "final": "iu",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "gw",
+      "final": "o",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "ung",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "蓋世英雄",
     "idiom2": "丐世英雄",
     "w0": {
@@ -10536,6 +15720,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "群衆路線",
+    "idiom2": "羣衆路線",
+    "w0": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "ung",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "in",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "揦口揦面",
     "idiom2": "嗱口嗱面",
     "w0": {
@@ -10605,6 +15813,54 @@ const duplicates = [
       "initial": "s",
       "final": "aai",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "躝屍趌路",
+    "idiom2": "躝屍䞘路",
+    "w0": {
+      "initial": "l",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "at",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "躝屍趷路",
+    "idiom2": "躝屍䞘路",
+    "w0": {
+      "initial": "l",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "at",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "6"
     }
   },
   {
@@ -10704,6 +15960,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "禮儀週週",
+    "idiom2": "禮儀周周",
+    "w0": {
+      "initial": "l",
+      "final": "ai",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "i",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "au",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "au",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "荔枝角站",
+    "idiom2": "茘枝角站",
+    "w0": {
+      "initial": "l",
+      "final": "ai",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ok",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "aam",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "甩甩咳咳",
     "idiom2": "犖犖确确",
     "w0": {
@@ -10725,6 +16029,30 @@ const duplicates = [
       "initial": "k",
       "final": "ak",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "淋淋瀋瀋",
+    "idiom2": "林林沈沈",
+    "w0": {
+      "initial": "l",
+      "final": "am",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "am",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "am",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "am",
+      "tone": "2"
     }
   },
   {
@@ -10944,6 +16272,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "琉球群島",
+    "idiom2": "流球羣島",
+    "w0": {
+      "initial": "l",
+      "final": "au",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "k",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "琉球群島",
+    "idiom2": "琉球羣島",
+    "w0": {
+      "initial": "l",
+      "final": "au",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "k",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "流離浪蕩",
     "idiom2": "流離朗蕩",
     "w0": {
@@ -10989,6 +16365,30 @@ const duplicates = [
       "initial": "f",
       "final": "aan",
       "tone": "2"
+    }
+  },
+  {
+    "idiom": "離行離迾",
+    "idiom2": "離行離列",
+    "w0": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "aat",
+      "tone": "6"
     }
   },
   {
@@ -11040,6 +16440,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "歛嘴歛脷",
+    "idiom2": "斂嘴斂脷",
+    "w0": {
+      "initial": "l",
+      "final": "im",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "eoi",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "im",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "廉正公署",
     "idiom2": "廉政公署",
     "w0": {
@@ -11088,8 +16512,80 @@ const duplicates = [
     }
   },
   {
+    "idiom": "零零丁丁",
+    "idiom2": "䌢䌢丁丁",
+    "w0": {
+      "initial": "l",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ing",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ing",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "淩淩林林",
+    "idiom2": "凌凌林林",
+    "w0": {
+      "initial": "l",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "am",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "am",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "零零林林",
     "idiom2": "凌凌林林",
+    "w0": {
+      "initial": "l",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "am",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "am",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "零零林林",
+    "idiom2": "淩淩林林",
     "w0": {
       "initial": "l",
       "final": "ing",
@@ -11160,6 +16656,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "靈城街道",
+    "idiom2": "陵城街道",
+    "w0": {
+      "initial": "l",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "囉哩囉嗦",
     "idiom2": "囉哩囉唆",
     "w0": {
@@ -11181,6 +16701,54 @@ const duplicates = [
       "initial": "s",
       "final": "o",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "攞苦嚟辛",
+    "idiom2": "攞苦來辛",
+    "w0": {
+      "initial": "l",
+      "final": "o",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "u",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ai",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "an",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "樑上君子",
+    "idiom2": "梁上君子",
+    "w0": {
+      "initial": "l",
+      "final": "oeng",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "oeng",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "gw",
+      "final": "an",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
     }
   },
   {
@@ -11304,6 +16872,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "落雨擔遮",
+    "idiom2": "落雨担遮",
+    "w0": {
+      "initial": "l",
+      "final": "ok",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "yu",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "aam",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "e",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "落雨絲溼",
+    "idiom2": "落雨斯溼",
+    "w0": {
+      "initial": "l",
+      "final": "ok",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "yu",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "ap",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "落馬洲路",
+    "idiom2": "落馬州路",
+    "w0": {
+      "initial": "l",
+      "final": "ok",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "aa",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "au",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "浪口洗面",
     "idiom2": "哴口洗面",
     "w0": {
@@ -11324,6 +16964,30 @@ const duplicates = [
     "w3": {
       "initial": "m",
       "final": "in",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "鋃鐺入獄",
+    "idiom2": "琅璫入獄",
+    "w0": {
+      "initial": "l",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "ong",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "ap",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "uk",
       "tone": "6"
     }
   },
@@ -11424,6 +17088,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "龍蟠虎踞",
+    "idiom2": "龍盤虎踞",
+    "w0": {
+      "initial": "l",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "p",
+      "final": "un",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "f",
+      "final": "u",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "eoi",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "攣弮蝦米",
     "idiom2": "攣弓蝦米",
     "w0": {
@@ -11445,6 +17133,30 @@ const duplicates = [
       "initial": "m",
       "final": "ai",
       "tone": "5"
+    }
+  },
+  {
+    "idiom": "聯群結隊",
+    "idiom2": "聯羣結隊",
+    "w0": {
+      "initial": "l",
+      "final": "yun",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "it",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "eoi",
+      "tone": "6"
     }
   },
   {
@@ -11568,6 +17280,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "唔好攪我",
+    "idiom2": "唔好搞我",
+    "w0": {
+      "initial": "m",
+      "final": "",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aau",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "ng",
+      "final": "o",
+      "tone": "5"
+    }
+  },
+  {
     "idiom": "唔好亂逳",
     "idiom2": "唔好亂喐",
     "w0": {
@@ -11589,6 +17325,30 @@ const duplicates = [
       "initial": "j",
       "final": "uk",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "唔駛客氣",
+    "idiom2": "唔使客氣",
+    "w0": {
+      "initial": "m",
+      "final": "",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "aak",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
     }
   },
   {
@@ -11688,6 +17448,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "唔駛旨意",
+    "idiom2": "唔使指意",
+    "w0": {
+      "initial": "m",
+      "final": "",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "i",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "唔駛旨意",
+    "idiom2": "唔使指擬",
+    "w0": {
+      "initial": "m",
+      "final": "",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "i",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "唔駛旨意",
+    "idiom2": "唔使旨意",
+    "w0": {
+      "initial": "m",
+      "final": "",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "i",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "唔制得過",
     "idiom2": "唔䎺得過",
     "w0": {
@@ -11712,6 +17544,198 @@ const duplicates = [
     }
   },
   {
+    "idiom": "唔製得過",
+    "idiom2": "唔䎺得過",
+    "w0": {
+      "initial": "m",
+      "final": "",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ak",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "gw",
+      "final": "o",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "唔製得過",
+    "idiom2": "唔制得過",
+    "w0": {
+      "initial": "m",
+      "final": "",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ak",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "gw",
+      "final": "o",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "麻痺大意",
+    "idiom2": "麻痹大意",
+    "w0": {
+      "initial": "m",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ei",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "i",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "麻骨柺杖",
+    "idiom2": "麻骨拐杖",
+    "w0": {
+      "initial": "m",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "gw",
+      "final": "at",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "gw",
+      "final": "aai",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "oeng",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "馬耳他人",
+    "idiom2": "馬爾他人",
+    "w0": {
+      "initial": "m",
+      "final": "aa",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "i",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "馬拉基亞",
+    "idiom2": "瑪拉基亞",
+    "w0": {
+      "initial": "m",
+      "final": "aa",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "馬鞍山站",
+    "idiom2": "馬安山站",
+    "w0": {
+      "initial": "m",
+      "final": "aa",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "o",
+      "final": "n",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "aam",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "萬里長城",
+    "idiom2": "萬裏長城",
+    "w0": {
+      "initial": "m",
+      "final": "aan",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "oeng",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "咪使旨意",
     "idiom2": "咪使指意",
     "w0": {
@@ -11733,6 +17757,54 @@ const duplicates = [
       "initial": "j",
       "final": "i",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "蚊滋噉聲",
+    "idiom2": "蚊嵫噉聲",
+    "w0": {
+      "initial": "m",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "am",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "蚊螆噉聲",
+    "idiom2": "蚊嵫噉聲",
+    "w0": {
+      "initial": "m",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "am",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "eng",
+      "tone": "1"
     }
   },
   {
@@ -11780,6 +17852,30 @@ const duplicates = [
     "w3": {
       "initial": "d",
       "final": "ung",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "民成李祐",
+    "idiom2": "文成李祐",
+    "w0": {
+      "initial": "m",
+      "final": "an",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "au",
       "tone": "6"
     }
   },
@@ -12288,6 +18384,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "眠幹睡溼",
+    "idiom2": "眠乾睡溼",
+    "w0": {
+      "initial": "m",
+      "final": "in",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "on",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "eoi",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "ap",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "緜緜瓜瓞",
+    "idiom2": "綿綿瓜瓞",
+    "w0": {
+      "initial": "m",
+      "final": "in",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "in",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "gw",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "it",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "面紅耳赤",
     "idiom2": "臉紅耳赤",
     "w0": {
@@ -12309,6 +18453,30 @@ const duplicates = [
       "initial": "c",
       "final": "ek",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "名韁利鎖",
+    "idiom2": "名繮利鎖",
+    "w0": {
+      "initial": "m",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "oeng",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "o",
+      "tone": "2"
     }
   },
   {
@@ -12504,8 +18672,128 @@ const duplicates = [
     }
   },
   {
+    "idiom": "杳無人菸",
+    "idiom2": "杳無人煙",
+    "w0": {
+      "initial": "m",
+      "final": "iu",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "渺無人煙",
+    "idiom2": "杳無人煙",
+    "w0": {
+      "initial": "m",
+      "final": "iu",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "渺無人煙",
+    "idiom2": "杳無人菸",
+    "w0": {
+      "initial": "m",
+      "final": "iu",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "渺無人菸",
+    "idiom2": "杳無人煙",
+    "w0": {
+      "initial": "m",
+      "final": "iu",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "渺無人菸",
     "idiom2": "杳無人菸",
+    "w0": {
+      "initial": "m",
+      "final": "iu",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "渺無人菸",
+    "idiom2": "渺無人煙",
     "w0": {
       "initial": "m",
       "final": "iu",
@@ -12696,6 +18984,102 @@ const duplicates = [
     }
   },
   {
+    "idiom": "毛里求斯",
+    "idiom2": "毛裏裘斯",
+    "w0": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "k",
+      "final": "au",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "毛里裘斯",
+    "idiom2": "毛裏裘斯",
+    "w0": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "k",
+      "final": "au",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "毛里裘斯",
+    "idiom2": "毛里求斯",
+    "w0": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "k",
+      "final": "au",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "模稜兩可",
+    "idiom2": "模棱兩可",
+    "w0": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "oeng",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "o",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "無尾飛陀",
     "idiom2": "無尾飛砣",
     "w0": {
@@ -12720,6 +19104,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "無線電視",
+    "idiom2": "無綫電視",
+    "w0": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "in",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "in",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "i",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "冇得走趲",
     "idiom2": "冇得走盞",
     "w0": {
@@ -12740,6 +19148,30 @@ const duplicates = [
     "w3": {
       "initial": "z",
       "final": "aan",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "冇定埋手",
+    "idiom2": "冇埞埋手",
+    "w0": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "eng",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "aai",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "au",
       "tone": "2"
     }
   },
@@ -13008,27 +19440,75 @@ const duplicates = [
     }
   },
   {
-    "idiom": "霧裡看花",
-    "idiom2": "霧裏看花",
+    "idiom": "黴黴臭臭",
+    "idiom2": "霉霉臭臭",
     "w0": {
       "initial": "m",
-      "final": "ou",
-      "tone": "6"
+      "final": "ui",
+      "tone": "4"
     },
     "w1": {
-      "initial": "l",
-      "final": "eoi",
-      "tone": "5"
+      "initial": "m",
+      "final": "ui",
+      "tone": "4"
     },
     "w2": {
-      "initial": "h",
-      "final": "on",
+      "initial": "c",
+      "final": "au",
       "tone": "3"
     },
     "w3": {
-      "initial": "f",
-      "final": "aa",
+      "initial": "c",
+      "final": "au",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "目擊証人",
+    "idiom2": "木棘証人",
+    "w0": {
+      "initial": "m",
+      "final": "uk",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ik",
       "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "ing",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "目擊證人",
+    "idiom2": "木棘証人",
+    "w0": {
+      "initial": "m",
+      "final": "uk",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ik",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "ing",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
     }
   },
   {
@@ -13056,6 +19536,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "目露凶光",
+    "idiom2": "目露兇光",
+    "w0": {
+      "initial": "m",
+      "final": "uk",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "gw",
+      "final": "ong",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "目無表情",
     "idiom2": "木無表情",
     "w0": {
@@ -13076,6 +19580,30 @@ const duplicates = [
     "w3": {
       "initial": "c",
       "final": "ing",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "目中無人",
+    "idiom2": "木中無人",
+    "w0": {
+      "initial": "m",
+      "final": "uk",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "an",
       "tone": "4"
     }
   },
@@ -13200,6 +19728,150 @@ const duplicates = [
     }
   },
   {
+    "idiom": "沒喫沒穿",
+    "idiom2": "沒吃沒穿",
+    "w0": {
+      "initial": "m",
+      "final": "ut",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "ut",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "yun",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "南江街道",
+    "idiom2": "南崗街道",
+    "w0": {
+      "initial": "n",
+      "final": "aam",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ong",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "南港島線",
+    "idiom2": "南港島綫",
+    "w0": {
+      "initial": "n",
+      "final": "aam",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ong",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "in",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "南源街道",
+    "idiom2": "南園街道",
+    "w0": {
+      "initial": "n",
+      "final": "aam",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "南沙群島",
+    "idiom2": "南沙羣島",
+    "w0": {
+      "initial": "n",
+      "final": "aam",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "南迴歸線",
+    "idiom2": "南回歸線",
+    "w0": {
+      "initial": "n",
+      "final": "aam",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "ui",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "gw",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "in",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "諗返轉頭",
     "idiom2": "諗翻轉頭",
     "w0": {
@@ -13296,6 +19968,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "你好囉喎",
+    "idiom2": "你好咯喎",
+    "w0": {
+      "initial": "n",
+      "final": "ei",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "o",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "w",
+      "final": "o",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "你最鍾意",
     "idiom2": "你最中意",
     "w0": {
@@ -13388,6 +20084,102 @@ const duplicates = [
     "w3": {
       "initial": "f",
       "final": "an",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "五行欠炳",
+    "idiom2": "五行欠抦",
+    "w0": {
+      "initial": "",
+      "final": "ng",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ang",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "im",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "b",
+      "final": "ing",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "五癆七傷",
+    "idiom2": "五勞七傷",
+    "w0": {
+      "initial": "",
+      "final": "ng",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "oeng",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "五顔六色",
+    "idiom2": "五顏六色",
+    "w0": {
+      "initial": "",
+      "final": "ng",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "ng",
+      "final": "aan",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "uk",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "ik",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "牙痛噉聲",
+    "idiom2": "牙痛咁聲",
+    "w0": {
+      "initial": "ng",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "ung",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "am",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "eng",
       "tone": "1"
     }
   },
@@ -13560,6 +20352,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "岩渕真奈",
+    "idiom2": "岩淵真奈",
+    "w0": {
+      "initial": "ng",
+      "final": "aam",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "an",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "n",
+      "final": "oi",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "巖巖巉巉",
     "idiom2": "岩岩巉巉",
     "w0": {
@@ -13581,6 +20397,54 @@ const duplicates = [
       "initial": "c",
       "final": "aam",
       "tone": "4"
+    }
+  },
+  {
+    "idiom": "眼見工夫",
+    "idiom2": "眼見功夫",
+    "w0": {
+      "initial": "ng",
+      "final": "aan",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "in",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "u",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "眼仔碌碌",
+    "idiom2": "眼仔睩睩",
+    "w0": {
+      "initial": "ng",
+      "final": "aan",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "ai",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "uk",
+      "tone": "1"
     }
   },
   {
@@ -13800,6 +20664,102 @@ const duplicates = [
     }
   },
   {
+    "idiom": "我好鍾意",
+    "idiom2": "我好中意",
+    "w0": {
+      "initial": "ng",
+      "final": "o",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "i",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "我唔鍾意",
+    "idiom2": "我唔中意",
+    "w0": {
+      "initial": "ng",
+      "final": "o",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "i",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "餓莩遍野",
+    "idiom2": "餓殍遍野",
+    "w0": {
+      "initial": "ng",
+      "final": "o",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "p",
+      "final": "iu",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "p",
+      "final": "in",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "e",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "臥薪嚐膽",
+    "idiom2": "臥薪嘗膽",
+    "w0": {
+      "initial": "ng",
+      "final": "o",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "an",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "oeng",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "aam",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "外部鏈接",
     "idiom2": "外部連接",
     "w0": {
@@ -13821,6 +20781,30 @@ const duplicates = [
       "initial": "z",
       "final": "ip",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "念念有詞",
+    "idiom2": "唸唸有詞",
+    "w0": {
+      "initial": "n",
+      "final": "im",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "n",
+      "final": "im",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "au",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "i",
+      "tone": "4"
     }
   },
   {
@@ -13896,6 +20880,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "愛財如命",
+    "idiom2": "愛才如命",
+    "w0": {
+      "initial": "",
+      "final": "oi",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "yu",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "ing",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "胺基乙酸",
+    "idiom2": "氨基乙酸",
+    "w0": {
+      "initial": "o",
+      "final": "n",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "yut",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "yun",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "按部就班",
     "idiom2": "按步就班",
     "w0": {
@@ -13920,6 +20952,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "耙齒蘿白",
+    "idiom2": "爬齒蘿蔔",
+    "w0": {
+      "initial": "p",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "i",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "o",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "b",
+      "final": "aak",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "柏索里尼",
+    "idiom2": "帕索里尼",
+    "w0": {
+      "initial": "p",
+      "final": "aak",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ok",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "n",
+      "final": "ei",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "攀龍附鳳",
     "idiom2": "扳龍附鳳",
     "w0": {
@@ -13941,6 +21021,54 @@ const duplicates = [
       "initial": "f",
       "final": "ung",
       "tone": "6"
+    }
+  },
+  {
+    "idiom": "鵬程萬里",
+    "idiom2": "鵬程萬裏",
+    "w0": {
+      "initial": "p",
+      "final": "aang",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "aan",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "澎湖群島",
+    "idiom2": "澎湖羣島",
+    "w0": {
+      "initial": "p",
+      "final": "aang",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "u",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
     }
   },
   {
@@ -13988,6 +21116,54 @@ const duplicates = [
     "w3": {
       "initial": "j",
       "final": "yut",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "娉婷淡定",
+    "idiom2": "娉婷倓定",
+    "w0": {
+      "initial": "p",
+      "final": "ing",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "aam",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ing",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "平山街道",
+    "idiom2": "坪山街道",
+    "w0": {
+      "initial": "p",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
       "tone": "6"
     }
   },
@@ -14088,6 +21264,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "盤滿鉢滿",
+    "idiom2": "盆滿鉢滿",
+    "w0": {
+      "initial": "p",
+      "final": "un",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "un",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ut",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "un",
+      "tone": "5"
+    }
+  },
+  {
     "idiom": "砂煲兄弟",
     "idiom2": "沙煲兄弟",
     "w0": {
@@ -14109,6 +21309,30 @@ const duplicates = [
       "initial": "d",
       "final": "ai",
       "tone": "6"
+    }
+  },
+  {
+    "idiom": "沙塵白霍",
+    "idiom2": "沙塵白攉",
+    "w0": {
+      "initial": "s",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "an",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aak",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "ok",
+      "tone": "3"
     }
   },
   {
@@ -14232,30 +21456,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "三爬兩撥",
-    "idiom2": "三扒兩撥",
-    "w0": {
-      "initial": "s",
-      "final": "aam",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "p",
-      "final": "aa",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "l",
-      "final": "oeng",
-      "tone": "5"
-    },
-    "w3": {
-      "initial": "b",
-      "final": "ut",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "山竉山罅",
     "idiom2": "山窿山罅",
     "w0": {
@@ -14277,6 +21477,30 @@ const duplicates = [
       "initial": "l",
       "final": "aa",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "散兵遊勇",
+    "idiom2": "散兵游勇",
+    "w0": {
+      "initial": "s",
+      "final": "aan",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ing",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "au",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "ung",
+      "tone": "5"
     }
   },
   {
@@ -14328,30 +21552,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "烚下烚下",
-    "idiom2": "拾下拾下",
-    "w0": {
-      "initial": "s",
-      "final": "aap",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "aap",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "5"
-    }
-  },
-  {
     "idiom": "煠下煠下",
     "idiom2": "拾下拾下",
     "w0": {
@@ -14376,56 +21576,8 @@ const duplicates = [
     }
   },
   {
-    "idiom": "煠下煠下",
-    "idiom2": "烚下烚下",
-    "w0": {
-      "initial": "s",
-      "final": "aap",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "aap",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "5"
-    }
-  },
-  {
     "idiom": "熠下熠下",
     "idiom2": "拾下拾下",
-    "w0": {
-      "initial": "s",
-      "final": "aap",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "aap",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "5"
-    }
-  },
-  {
-    "idiom": "熠下熠下",
-    "idiom2": "烚下烚下",
     "w0": {
       "initial": "s",
       "final": "aap",
@@ -14474,30 +21626,6 @@ const duplicates = [
   {
     "idiom": "霎下霎下",
     "idiom2": "拾下拾下",
-    "w0": {
-      "initial": "s",
-      "final": "aap",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "aap",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "5"
-    }
-  },
-  {
-    "idiom": "霎下霎下",
-    "idiom2": "烚下烚下",
     "w0": {
       "initial": "s",
       "final": "aap",
@@ -14570,30 +21698,6 @@ const duplicates = [
   {
     "idiom": "霎吓霎吓",
     "idiom2": "拾下拾下",
-    "w0": {
-      "initial": "s",
-      "final": "aap",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "aap",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "5"
-    }
-  },
-  {
-    "idiom": "霎吓霎吓",
-    "idiom2": "烚下烚下",
     "w0": {
       "initial": "s",
       "final": "aap",
@@ -14808,6 +21912,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "西沙群島",
+    "idiom2": "西沙羣島",
+    "w0": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "洗定蘿柚",
     "idiom2": "洗定籮柚",
     "w0": {
@@ -14829,6 +21957,78 @@ const duplicates = [
       "initial": "j",
       "final": "au",
       "tone": "2"
+    }
+  },
+  {
+    "idiom": "勢不可當",
+    "idiom2": "勢不可擋",
+    "w0": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "o",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ong",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "細路哥頭",
+    "idiom2": "細佬哥頭",
+    "w0": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "o",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "au",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "細眉細眼",
+    "idiom2": "細微細眼",
+    "w0": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ei",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "ng",
+      "final": "aan",
+      "tone": "5"
     }
   },
   {
@@ -14856,6 +22056,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "深海菸囪",
+    "idiom2": "深海煙囪",
+    "w0": {
+      "initial": "s",
+      "final": "am",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "oi",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "ung",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "心無旁鶩",
+    "idiom2": "心無旁騖",
+    "w0": {
+      "initial": "s",
+      "final": "am",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "p",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "心砰砰跳",
     "idiom2": "心怦怦跳",
     "w0": {
@@ -14877,6 +22125,54 @@ const duplicates = [
       "initial": "t",
       "final": "iu",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "深山野嶴",
+    "idiom2": "深山野墺",
+    "w0": {
+      "initial": "s",
+      "final": "am",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "e",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "o",
+      "final": "u",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "心臟移殖",
+    "idiom2": "心臟移植",
+    "w0": {
+      "initial": "s",
+      "final": "am",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "ong",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "i",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ik",
+      "tone": "6"
     }
   },
   {
@@ -14904,6 +22200,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "新畿內亞",
+    "idiom2": "新幾內亞",
+    "w0": {
+      "initial": "s",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "n",
+      "final": "oi",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "身驕肉貴",
     "idiom2": "身嬌肉貴",
     "w0": {
@@ -14925,6 +22245,78 @@ const duplicates = [
       "initial": "gw",
       "final": "ai",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "新愁舊恨",
+    "idiom2": "新仇舊恨",
+    "w0": {
+      "initial": "s",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "au",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "an",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "新城電臺",
+    "idiom2": "新城電台",
+    "w0": {
+      "initial": "s",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "in",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "新臺高速",
+    "idiom2": "新台高速",
+    "w0": {
+      "initial": "s",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "uk",
+      "tone": "1"
     }
   },
   {
@@ -15000,6 +22392,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "生殺與奪",
+    "idiom2": "生殺予奪",
+    "w0": {
+      "initial": "s",
+      "final": "ang",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "yu",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "yut",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "溼水欖覈",
+    "idiom2": "溼水欖核",
+    "w0": {
+      "initial": "s",
+      "final": "ap",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "eoi",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "aam",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "w",
+      "final": "at",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "失之毫釐",
     "idiom2": "失之毫厘",
     "w0": {
@@ -15024,6 +22464,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "實鼓實鑿",
+    "idiom2": "實古實鑿",
+    "w0": {
+      "initial": "s",
+      "final": "at",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "u",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "at",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ok",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "收心養性",
+    "idiom2": "修心養性",
+    "w0": {
+      "initial": "s",
+      "final": "au",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "am",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "oeng",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "手板眼見",
     "idiom2": "手扳眼見",
     "w0": {
@@ -15045,6 +22533,30 @@ const duplicates = [
       "initial": "g",
       "final": "in",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "手塚治蟲",
+    "idiom2": "手塚治虫",
+    "w0": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "ung",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "i",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "ung",
+      "tone": "4"
     }
   },
   {
@@ -15192,6 +22704,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "死而不殭",
+    "idiom2": "死而不僵",
+    "w0": {
+      "initial": "s",
+      "final": "ei",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "i",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "oeng",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "死淨把口",
     "idiom2": "死剩把口",
     "w0": {
@@ -15213,6 +22749,102 @@ const duplicates = [
       "initial": "h",
       "final": "au",
       "tone": "2"
+    }
+  },
+  {
+    "idiom": "水洩不通",
+    "idiom2": "水泄不通",
+    "w0": {
+      "initial": "s",
+      "final": "eoi",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "it",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "ung",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "碎碎平安",
+    "idiom2": "歲歲平安",
+    "w0": {
+      "initial": "s",
+      "final": "eoi",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "eoi",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "p",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "o",
+      "final": "n",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "施特勞斯",
+    "idiom2": "斯特勞斯",
+    "w0": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "ak",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "司法覆覈",
+    "idiom2": "司法覆核",
+    "w0": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "f",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "at",
+      "tone": "6"
     }
   },
   {
@@ -15288,6 +22920,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "施華力腸",
+    "idiom2": "司華力腸",
+    "w0": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ik",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "oeng",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "施華力腸",
+    "idiom2": "思華力腸",
+    "w0": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ik",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "oeng",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "屎胐生瘡",
+    "idiom2": "屎窟生瘡",
+    "w0": {
+      "initial": "s",
+      "final": "i",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "at",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "aang",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "ong",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "屎窟撞棍",
     "idiom2": "屎忽撞棍",
     "w0": {
@@ -15309,6 +23013,54 @@ const duplicates = [
       "initial": "gw",
       "final": "an",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "時移勢易",
+    "idiom2": "時移世易",
+    "w0": {
+      "initial": "s",
+      "final": "i",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "i",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "ik",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "士多啤釐",
+    "idiom2": "士多啤梨",
+    "w0": {
+      "initial": "s",
+      "final": "i",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "o",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "e",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "2"
     }
   },
   {
@@ -15552,6 +23304,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "士美非路",
+    "idiom2": "士美菲路",
+    "w0": {
+      "initial": "s",
+      "final": "i",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ei",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "f",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "食得瞓得",
     "idiom2": "食得睏得",
     "w0": {
@@ -15600,6 +23376,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "食欲不振",
+    "idiom2": "食慾不振",
+    "w0": {
+      "initial": "s",
+      "final": "ik",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "an",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "食蓮子羹",
     "idiom2": "食蓮子羮",
     "w0": {
@@ -15620,6 +23420,30 @@ const duplicates = [
     "w3": {
       "initial": "g",
       "final": "ang",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "食無情鷄",
+    "idiom2": "食無情雞",
+    "w0": {
+      "initial": "s",
+      "final": "ik",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ai",
       "tone": "1"
     }
   },
@@ -15645,6 +23469,102 @@ const duplicates = [
       "initial": "b",
       "final": "ou",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "成群結隊",
+    "idiom2": "成羣結隊",
+    "w0": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "it",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "eoi",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "承您貴言",
+    "idiom2": "承你貴言",
+    "w0": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "n",
+      "final": "ei",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "gw",
+      "final": "ai",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "in",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "乘勝追擊",
+    "idiom2": "乘勝狙擊",
+    "w0": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "eoi",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ik",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "盛氣淩人",
+    "idiom2": "盛氣凌人",
+    "w0": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ing",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "an",
+      "tone": "4"
     }
   },
   {
@@ -15864,6 +23784,150 @@ const duplicates = [
     }
   },
   {
+    "idiom": "傻傻地嘅",
+    "idiom2": "傻傻哋嘅",
+    "w0": {
+      "initial": "s",
+      "final": "o",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "o",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ei",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "e",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "商業電臺",
+    "idiom2": "商業電台",
+    "w0": {
+      "initial": "s",
+      "final": "oeng",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "ip",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "in",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "尚方寶劍",
+    "idiom2": "上方寶劍",
+    "w0": {
+      "initial": "s",
+      "final": "oeng",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ong",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "im",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "上行下效",
+    "idiom2": "上行下傚",
+    "w0": {
+      "initial": "s",
+      "final": "oeng",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ang",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "aau",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "殊途同歸",
+    "idiom2": "殊塗同歸",
+    "w0": {
+      "initial": "s",
+      "final": "yu",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "gw",
+      "final": "ai",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "船堅砲利",
+    "idiom2": "船堅炮利",
+    "w0": {
+      "initial": "s",
+      "final": "yun",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "in",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "p",
+      "final": "aau",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "貪得無饜",
     "idiom2": "貪得無厭",
     "w0": {
@@ -15936,6 +24000,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "睇起上嚟",
+    "idiom2": "睇起上來",
+    "w0": {
+      "initial": "t",
+      "final": "ai",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "oeng",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ai",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "體外授精",
+    "idiom2": "體外受精",
+    "w0": {
+      "initial": "t",
+      "final": "ai",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "ng",
+      "final": "oi",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "au",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ing",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "提拉米蘇",
     "idiom2": "堤拉米蘇",
     "w0": {
@@ -15960,27 +24072,51 @@ const duplicates = [
     }
   },
   {
-    "idiom": "偷眲拐騙",
-    "idiom2": "偷呃拐騙",
+    "idiom": "吞金滅餸",
+    "idiom2": "吞金滅宋",
+    "w0": {
+      "initial": "t",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "am",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "it",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "ung",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "偷樑換柱",
+    "idiom2": "偷梁換柱",
     "w0": {
       "initial": "t",
       "final": "au",
       "tone": "1"
     },
     "w1": {
-      "initial": "ng",
-      "final": "aak",
-      "tone": "1"
+      "initial": "l",
+      "final": "oeng",
+      "tone": "4"
     },
     "w2": {
-      "initial": "gw",
-      "final": "aai",
-      "tone": "2"
+      "initial": "w",
+      "final": "un",
+      "tone": "6"
     },
     "w3": {
-      "initial": "p",
-      "final": "in",
-      "tone": "3"
+      "initial": "c",
+      "final": "yu",
+      "tone": "5"
     }
   },
   {
@@ -16080,6 +24216,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "天作之盒",
+    "idiom2": "天作之合",
+    "w0": {
+      "initial": "t",
+      "final": "in",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "ok",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ap",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "婷婷玉立",
     "idiom2": "亭亭玉立",
     "w0": {
@@ -16173,6 +24333,78 @@ const duplicates = [
       "initial": "s",
       "final": "aan",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "跳樑小丑",
+    "idiom2": "跳梁小醜",
+    "w0": {
+      "initial": "t",
+      "final": "iu",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "oeng",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "iu",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "au",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "跳樑小醜",
+    "idiom2": "跳梁小醜",
+    "w0": {
+      "initial": "t",
+      "final": "iu",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "oeng",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "iu",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "au",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "跳樑小醜",
+    "idiom2": "跳樑小丑",
+    "w0": {
+      "initial": "t",
+      "final": "iu",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "oeng",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "iu",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "au",
+      "tone": "2"
     }
   },
   {
@@ -16320,6 +24552,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "臺灣海峽",
+    "idiom2": "台灣海峽",
+    "w0": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "oi",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "aap",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "堂吉訶德",
+    "idiom2": "唐吉訶德",
+    "w0": {
+      "initial": "t",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "at",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "o",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ak",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "土耳其玉",
     "idiom2": "土耳其浴",
     "w0": {
@@ -16364,6 +24644,30 @@ const duplicates = [
     "w3": {
       "initial": "s",
       "final": "eon",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "通用電氣",
+    "idiom2": "通用電器",
+    "w0": {
+      "initial": "t",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "ung",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "in",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ei",
       "tone": "3"
     }
   },
@@ -16440,6 +24744,102 @@ const duplicates = [
     }
   },
   {
+    "idiom": "同流合烏",
+    "idiom2": "同流合污",
+    "w0": {
+      "initial": "t",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "ap",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "w",
+      "final": "u",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "同臺食飯",
+    "idiom2": "同檯食飯",
+    "w0": {
+      "initial": "t",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "ik",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "aan",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "脫韁野馬",
+    "idiom2": "脫繮野馬",
+    "w0": {
+      "initial": "t",
+      "final": "yut",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "oeng",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "e",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "aa",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "脫氧覈糖",
+    "idiom2": "脫氧核糖",
+    "w0": {
+      "initial": "t",
+      "final": "yut",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "oeng",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "at",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "ong",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "譁衆取寵",
     "idiom2": "嘩衆取寵",
     "w0": {
@@ -16464,6 +24864,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "歪打正著",
+    "idiom2": "歪打正着",
+    "w0": {
+      "initial": "w",
+      "final": "aai",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "aa",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "ing",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "oek",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "畫花口面",
     "idiom2": "劃花口面",
     "w0": {
@@ -16485,6 +24909,30 @@ const duplicates = [
       "initial": "m",
       "final": "in",
       "tone": "6"
+    }
+  },
+  {
+    "idiom": "畫壞鍾馗",
+    "idiom2": "劃壞鍾馗",
+    "w0": {
+      "initial": "w",
+      "final": "aak",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "kw",
+      "final": "ai",
+      "tone": "4"
     }
   },
   {
@@ -16584,6 +25032,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "唯纔是用",
+    "idiom2": "唯才是用",
+    "w0": {
+      "initial": "w",
+      "final": "ai",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "i",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "ung",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "維基辭典",
+    "idiom2": "維基詞典",
+    "w0": {
+      "initial": "w",
+      "final": "ai",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "i",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "in",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "違強陵弱",
     "idiom2": "違強凌弱",
     "w0": {
@@ -16629,6 +25125,30 @@ const duplicates = [
       "initial": "z",
       "final": "yun",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "瘟頭瘟腦",
+    "idiom2": "殟頭殟腦",
+    "w0": {
+      "initial": "w",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "w",
+      "final": "an",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "n",
+      "final": "ou",
+      "tone": "5"
     }
   },
   {
@@ -16824,6 +25344,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "雲臺花園",
+    "idiom2": "雲台花園",
+    "w0": {
+      "initial": "w",
+      "final": "an",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "f",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "蕓蕓衆生",
     "idiom2": "芸芸衆生",
     "w0": {
@@ -16896,6 +25440,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "屈頭鷄仔",
+    "idiom2": "屈頭雞仔",
+    "w0": {
+      "initial": "w",
+      "final": "at",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ai",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "喴嘩鬼叫",
     "idiom2": "喂哇鬼叫",
     "w0": {
@@ -16917,6 +25485,54 @@ const duplicates = [
       "initial": "g",
       "final": "iu",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "域名搶註",
+    "idiom2": "域名搶注",
+    "w0": {
+      "initial": "w",
+      "final": "ik",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "eng",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "c",
+      "final": "oeng",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "yu",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "永誌不忘",
+    "idiom2": "永志不忘",
+    "w0": {
+      "initial": "w",
+      "final": "ing",
+      "tone": "5"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "ong",
+      "tone": "4"
     }
   },
   {
@@ -16944,8 +25560,8 @@ const duplicates = [
     }
   },
   {
-    "idiom": "黃綠醫生",
-    "idiom2": "黃六醫生",
+    "idiom": "黃粱一夢",
+    "idiom2": "黃梁一夢",
     "w0": {
       "initial": "w",
       "final": "ong",
@@ -16953,18 +25569,42 @@ const duplicates = [
     },
     "w1": {
       "initial": "l",
-      "final": "uk",
-      "tone": "6"
+      "final": "oeng",
+      "tone": "4"
     },
     "w2": {
       "initial": "j",
-      "final": "i",
+      "final": "at",
       "tone": "1"
     },
     "w3": {
-      "initial": "s",
-      "final": "ang",
+      "initial": "m",
+      "final": "ung",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "黃粱一夢",
+    "idiom2": "黃樑一夢",
+    "w0": {
+      "initial": "w",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "oeng",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "at",
       "tone": "1"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "ung",
+      "tone": "6"
     }
   },
   {
@@ -17064,6 +25704,102 @@ const duplicates = [
     }
   },
   {
+    "idiom": "污菸障氣",
+    "idiom2": "污煙障氣",
+    "w0": {
+      "initial": "w",
+      "final": "u",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "oeng",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "烏煙瘴氣",
+    "idiom2": "污煙障氣",
+    "w0": {
+      "initial": "w",
+      "final": "u",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "oeng",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "烏煙瘴氣",
+    "idiom2": "污菸障氣",
+    "w0": {
+      "initial": "w",
+      "final": "u",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "oeng",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "烏菸瘴氣",
+    "idiom2": "污煙障氣",
+    "w0": {
+      "initial": "w",
+      "final": "u",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "oeng",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "烏菸瘴氣",
     "idiom2": "污菸障氣",
     "w0": {
@@ -17084,6 +25820,54 @@ const duplicates = [
     "w3": {
       "initial": "h",
       "final": "ei",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "烏菸瘴氣",
+    "idiom2": "烏煙瘴氣",
+    "w0": {
+      "initial": "w",
+      "final": "u",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "in",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "oeng",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ei",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "烏蘭巴託",
+    "idiom2": "烏蘭巴托",
+    "w0": {
+      "initial": "w",
+      "final": "u",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "aan",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "t",
+      "final": "ok",
       "tone": "3"
     }
   },
@@ -17496,27 +26280,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "烏茲別克",
-    "idiom2": "烏滋別克",
+    "idiom": "狐群狗黨",
+    "idiom2": "狐羣狗黨",
     "w0": {
       "initial": "w",
       "final": "u",
-      "tone": "1"
+      "tone": "4"
     },
     "w1": {
-      "initial": "z",
-      "final": "i",
-      "tone": "1"
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
     },
     "w2": {
-      "initial": "b",
-      "final": "it",
-      "tone": "6"
+      "initial": "g",
+      "final": "au",
+      "tone": "2"
     },
     "w3": {
-      "initial": "h",
-      "final": "ak",
-      "tone": "1"
+      "initial": "d",
+      "final": "ong",
+      "tone": "2"
     }
   },
   {
@@ -17784,6 +26568,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "鬍鬚簕特",
+    "idiom2": "鬍鬚勒特",
+    "w0": {
+      "initial": "w",
+      "final": "u",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ak",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ak",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "回光返照",
     "idiom2": "回光反照",
     "w0": {
@@ -17877,6 +26685,78 @@ const duplicates = [
       "initial": "j",
       "final": "i",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "迴轉壽司",
+    "idiom2": "回轉壽司",
+    "w0": {
+      "initial": "w",
+      "final": "ui",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "yun",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "au",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "活躍分子",
+    "idiom2": "活躍份子",
+    "w0": {
+      "initial": "w",
+      "final": "ut",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "oek",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "f",
+      "final": "an",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "揸黃腳鷄",
+    "idiom2": "揸黃腳雞",
+    "w0": {
+      "initial": "z",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "oek",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ai",
+      "tone": "1"
     }
   },
   {
@@ -18072,6 +26952,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "贊不絕口",
+    "idiom2": "讚不絕口",
+    "w0": {
+      "initial": "z",
+      "final": "aan",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "yut",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "au",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "爭返啖氣",
     "idiom2": "爭番啖氣",
     "w0": {
@@ -18093,6 +26997,78 @@ const duplicates = [
       "initial": "h",
       "final": "ei",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "真材實學",
+    "idiom2": "真才實學",
+    "w0": {
+      "initial": "z",
+      "final": "an",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "c",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "at",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ok",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "振振有辭",
+    "idiom2": "振振有詞",
+    "w0": {
+      "initial": "z",
+      "final": "an",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "an",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "j",
+      "final": "au",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "i",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "執豆噉執",
+    "idiom2": "執豆咁執",
+    "w0": {
+      "initial": "z",
+      "final": "ap",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "am",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "ap",
+      "tone": "1"
     }
   },
   {
@@ -18168,6 +27144,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "躓手躓腳",
+    "idiom2": "窒手窒腳",
+    "w0": {
+      "initial": "z",
+      "final": "at",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "at",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "oek",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "週遊世界",
     "idiom2": "周遊世界",
     "w0": {
@@ -18216,6 +27216,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "周身八寶",
+    "idiom2": "周身八寳",
+    "w0": {
+      "initial": "z",
+      "final": "au",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "an",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "週身酸痛",
     "idiom2": "週身痠痛",
     "w0": {
@@ -18240,6 +27264,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "周支無日",
+    "idiom2": "周之無日",
+    "w0": {
+      "initial": "z",
+      "final": "au",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "at",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "走夾唔抖",
     "idiom2": "走夾唔唞",
     "w0": {
@@ -18261,6 +27309,30 @@ const duplicates = [
       "initial": "t",
       "final": "au",
       "tone": "2"
+    }
+  },
+  {
+    "idiom": "走爲上著",
+    "idiom2": "走爲上着",
+    "w0": {
+      "initial": "z",
+      "final": "au",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "ai",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "oeng",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "oek",
+      "tone": "6"
     }
   },
   {
@@ -18408,6 +27480,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "滋遊倓定",
+    "idiom2": "滋悠淡定",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "aam",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ing",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "滋遊倓定",
+    "idiom2": "滋油淡定",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "aam",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ing",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "滋遊倓定",
+    "idiom2": "滋游倓定",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "aam",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ing",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "芝麻綠豆",
     "idiom2": "脂麻綠豆",
     "w0": {
@@ -18480,6 +27624,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "資治通鑒",
+    "idiom2": "資治通鑑",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "aam",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "指吓個鼻",
     "idiom2": "指下個鼻",
     "w0": {
@@ -18520,6 +27688,78 @@ const duplicates = [
       "initial": "d",
       "final": "uk",
       "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "oek",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "指手督腳",
+    "idiom2": "指手㧻腳",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "oek",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "指手督腳",
+    "idiom2": "指手厾腳",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "oek",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "指手畫腳",
+    "idiom2": "指手劃腳",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "w",
+      "final": "aak",
+      "tone": "6"
     },
     "w3": {
       "initial": "g",
@@ -18624,6 +27864,126 @@ const duplicates = [
     }
   },
   {
+    "idiom": "紙紮下扒",
+    "idiom2": "紙扎下巴",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "p",
+      "final": "aa",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "紙紮下扒",
+    "idiom2": "紙紮下巴",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "p",
+      "final": "aa",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "紙紮老虎",
+    "idiom2": "紙扎老虎",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ou",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "u",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "置地廣塲",
+    "idiom2": "置地廣場",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "ei",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "gw",
+      "final": "ong",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "oeng",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "自由騎士",
+    "idiom2": "自由騎仕",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "au",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "k",
+      "final": "e",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "i",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "自繇自在",
     "idiom2": "自由自在",
     "w0": {
@@ -18645,6 +28005,54 @@ const duplicates = [
       "initial": "z",
       "final": "oi",
       "tone": "6"
+    }
+  },
+  {
+    "idiom": "自討苦喫",
+    "idiom2": "自討苦吃",
+    "w0": {
+      "initial": "z",
+      "final": "i",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "t",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "f",
+      "final": "u",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "積極分子",
+    "idiom2": "積極份子",
+    "w0": {
+      "initial": "z",
+      "final": "ik",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ik",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "f",
+      "final": "an",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
     }
   },
   {
@@ -19128,6 +28536,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "節肢動物",
+    "idiom2": "節支動物",
+    "w0": {
+      "initial": "z",
+      "final": "it",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "ung",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "m",
+      "final": "at",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "朝行晩拆",
+    "idiom2": "朝桁晚拆",
+    "w0": {
+      "initial": "z",
+      "final": "iu",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "ong",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "aan",
+      "tone": "5"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "aak",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "照版煮碗",
     "idiom2": "照板煮碗",
     "w0": {
@@ -19224,6 +28680,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "將軍澳線",
+    "idiom2": "將軍澳綫",
+    "w0": {
+      "initial": "z",
+      "final": "oeng",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "gw",
+      "final": "an",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "o",
+      "final": "u",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "in",
+      "tone": "3"
+    }
+  },
+  {
+    "idiom": "將勤補絀",
+    "idiom2": "將勤補拙",
+    "w0": {
+      "initial": "z",
+      "final": "oeng",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "k",
+      "final": "an",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "yut",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "再接再礪",
     "idiom2": "再接再厲",
     "w0": {
@@ -19296,6 +28800,78 @@ const duplicates = [
     }
   },
   {
+    "idiom": "早死早著",
+    "idiom2": "早死早着",
+    "w0": {
+      "initial": "z",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "ei",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "oek",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "早走早著",
+    "idiom2": "早走早着",
+    "w0": {
+      "initial": "z",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "au",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "oek",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "早著先機",
+    "idiom2": "早着先機",
+    "w0": {
+      "initial": "z",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "oek",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "in",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ei",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "做到索氣",
     "idiom2": "做到嗍氣",
     "w0": {
@@ -19317,6 +28893,54 @@ const duplicates = [
       "initial": "h",
       "final": "ei",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "做乜家伙",
+    "idiom2": "做乜傢伙",
+    "w0": {
+      "initial": "z",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "at",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "o",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "粥粉麪飯",
+    "idiom2": "粥粉面飯",
+    "w0": {
+      "initial": "z",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "an",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "m",
+      "final": "in",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "aan",
+      "tone": "6"
     }
   },
   {
@@ -19344,32 +28968,128 @@ const duplicates = [
     }
   },
   {
-    "idiom": "亞保亞勝",
-    "idiom2": "阿保阿勝",
+    "idiom": "鐘落潭站",
+    "idiom2": "鍾落潭站",
     "w0": {
-      "initial": "a",
-      "final": "a",
-      "tone": "3"
+      "initial": "z",
+      "final": "ung",
+      "tone": "1"
     },
     "w1": {
-      "initial": "b",
-      "final": "ou",
-      "tone": "2"
+      "initial": "l",
+      "final": "ok",
+      "tone": "6"
     },
     "w2": {
-      "initial": "a",
-      "final": "a",
-      "tone": "3"
+      "initial": "t",
+      "final": "aam",
+      "tone": "4"
     },
     "w3": {
-      "initial": "s",
-      "final": "ing",
-      "tone": "3"
+      "initial": "z",
+      "final": "aam",
+      "tone": "6"
     }
   },
   {
-    "idiom": "阿德萊德",
-    "idiom2": "阿得萊德",
+    "idiom": "鍾山西站",
+    "idiom2": "中山西站",
+    "w0": {
+      "initial": "z",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "ai",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "aam",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "重冇咁嬲",
+    "idiom2": "仲冇咁嬲",
+    "w0": {
+      "initial": "z",
+      "final": "ung",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "m",
+      "final": "ou",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "am",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "n",
+      "final": "au",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "諸葛紫麒",
+    "idiom2": "諸葛紫岐",
+    "w0": {
+      "initial": "z",
+      "final": "yu",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "ot",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "k",
+      "final": "ei",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "絕代雙驕",
+    "idiom2": "絕代商驕",
+    "w0": {
+      "initial": "z",
+      "final": "yut",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "oi",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "oeng",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "iu",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "阿得萊德",
+    "idiom2": "阿德萊德",
     "w0": {
       "initial": "a",
       "final": "a",
@@ -19392,8 +29112,8 @@ const duplicates = [
     }
   },
   {
-    "idiom": "阿拉巴馬",
-    "idiom2": "亞拉巴馬",
+    "idiom": "阿蘭賣豬",
+    "idiom2": "亞蘭賣豬",
     "w0": {
       "initial": "a",
       "final": "a",
@@ -19401,18 +29121,42 @@ const duplicates = [
     },
     "w1": {
       "initial": "l",
-      "final": "aai",
-      "tone": "1"
+      "final": "aan",
+      "tone": "4"
     },
     "w2": {
-      "initial": "b",
-      "final": "aa",
+      "initial": "m",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "z",
+      "final": "yu",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "阿聾燒炮",
+    "idiom2": "亞聾燒炮",
+    "w0": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "iu",
       "tone": "1"
     },
     "w3": {
-      "initial": "m",
-      "final": "aa",
-      "tone": "5"
+      "initial": "p",
+      "final": "aau",
+      "tone": "3"
     }
   },
   {
@@ -19464,78 +29208,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "挨挨憑憑",
-    "idiom2": "挨挨凭凭",
-    "w0": {
-      "initial": "a",
-      "final": "ai",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "a",
-      "final": "ai",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "ang",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "b",
-      "final": "ang",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "暗渡陳倉",
-    "idiom2": "暗度陳倉",
-    "w0": {
-      "initial": "a",
-      "final": "m",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "d",
-      "final": "ou",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "c",
-      "final": "an",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "c",
-      "final": "ong",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "歐幾里得",
-    "idiom2": "歐幾里德",
-    "w0": {
-      "initial": "a",
-      "final": "u",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "g",
-      "final": "ei",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "l",
-      "final": "ei",
-      "tone": "5"
-    },
-    "w3": {
-      "initial": "d",
-      "final": "ak",
-      "tone": "1"
-    }
-  },
-  {
     "idiom": "吧唧吧唧",
     "idiom2": "巴唧巴唧",
     "w0": {
@@ -19557,54 +29229,6 @@ const duplicates = [
       "initial": "z",
       "final": "ik",
       "tone": "1"
-    }
-  },
-  {
-    "idiom": "白費唇舌",
-    "idiom2": "白費脣舌",
-    "w0": {
-      "initial": "b",
-      "final": "aak",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "f",
-      "final": "ai",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "eon",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "s",
-      "final": "it",
-      "tone": "3"
-    }
-  },
-  {
-    "idiom": "白吃白喝",
-    "idiom2": "白喫白喝",
-    "w0": {
-      "initial": "b",
-      "final": "aak",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "ek",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "aak",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "ot",
-      "tone": "3"
     }
   },
   {
@@ -19632,27 +29256,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "扮呢扮路",
-    "idiom2": "扮呢扮嚕",
+    "idiom": "斑駮陸離",
+    "idiom2": "斑駁陸離",
     "w0": {
       "initial": "b",
       "final": "aan",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "n",
-      "final": "i",
       "tone": "1"
     },
-    "w2": {
+    "w1": {
       "initial": "b",
-      "final": "aan",
+      "final": "ok",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "uk",
       "tone": "6"
     },
     "w3": {
       "initial": "l",
-      "final": "ou",
-      "tone": "3"
+      "final": "ei",
+      "tone": "4"
     }
   },
   {
@@ -19752,27 +29376,51 @@ const duplicates = [
     }
   },
   {
-    "idiom": "篳門閨竇",
-    "idiom2": "蓽門圭竇",
+    "idiom": "不來梅港",
+    "idiom2": "不萊梅港",
     "w0": {
       "initial": "b",
       "final": "at",
       "tone": "1"
     },
     "w1": {
-      "initial": "m",
-      "final": "un",
+      "initial": "l",
+      "final": "oi",
       "tone": "4"
     },
     "w2": {
-      "initial": "gw",
-      "final": "ai",
+      "initial": "m",
+      "final": "ui",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "g",
+      "final": "ong",
+      "tone": "2"
+    }
+  },
+  {
+    "idiom": "不着邊際",
+    "idiom2": "不著邊際",
+    "w0": {
+      "initial": "b",
+      "final": "at",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "z",
+      "final": "oek",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "in",
       "tone": "1"
     },
     "w3": {
-      "initial": "d",
-      "final": "au",
-      "tone": "6"
+      "initial": "z",
+      "final": "ai",
+      "tone": "3"
     }
   },
   {
@@ -19848,6 +29496,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "博格達峯",
+    "idiom2": "博格達峰",
+    "w0": {
+      "initial": "b",
+      "final": "ok",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "aak",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "d",
+      "final": "aat",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "f",
+      "final": "ung",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "佈爾喬亞",
     "idiom2": "布爾喬亞",
     "w0": {
@@ -19872,56 +29544,56 @@ const duplicates = [
     }
   },
   {
-    "idiom": "步步高升",
-    "idiom2": "步步高昇",
+    "idiom": "佈列塔尼",
+    "idiom2": "布列塔尼",
     "w0": {
       "initial": "b",
       "final": "ou",
-      "tone": "6"
+      "tone": "3"
     },
     "w1": {
-      "initial": "b",
-      "final": "ou",
+      "initial": "l",
+      "final": "it",
       "tone": "6"
     },
     "w2": {
-      "initial": "g",
-      "final": "ou",
-      "tone": "1"
+      "initial": "t",
+      "final": "aap",
+      "tone": "3"
     },
     "w3": {
-      "initial": "s",
-      "final": "ing",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "步步高陞",
-    "idiom2": "步步高昇",
-    "w0": {
-      "initial": "b",
-      "final": "ou",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "b",
-      "final": "ou",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "g",
-      "final": "ou",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "s",
-      "final": "ing",
-      "tone": "1"
+      "initial": "n",
+      "final": "ei",
+      "tone": "4"
     }
   },
   {
     "idiom": "步步高陞",
     "idiom2": "步步高升",
+    "w0": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "s",
+      "final": "ing",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "步步高陞",
+    "idiom2": "步步高昇",
     "w0": {
       "initial": "b",
       "final": "ou",
@@ -20088,51 +29760,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "抽油煙機",
-    "idiom2": "抽油菸機",
+    "idiom": "七臺河市",
+    "idiom2": "七台河市",
     "w0": {
       "initial": "c",
-      "final": "au",
+      "final": "at",
       "tone": "1"
     },
     "w1": {
-      "initial": "j",
-      "final": "au",
+      "initial": "t",
+      "final": "oi",
       "tone": "4"
     },
     "w2": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "ei",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "春光乍洩",
-    "idiom2": "春光乍泄",
-    "w0": {
-      "initial": "c",
-      "final": "eon",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "gw",
-      "final": "ong",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "z",
-      "final": "aa",
-      "tone": "3"
+      "initial": "h",
+      "final": "o",
+      "tone": "4"
     },
     "w3": {
       "initial": "s",
-      "final": "it",
-      "tone": "3"
+      "final": "i",
+      "tone": "5"
     }
   },
   {
@@ -20208,51 +29856,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "藏污納垢",
-    "idiom2": "藏汙納垢",
+    "idiom": "長嗟短嘆",
+    "idiom2": "長嗟短歎",
     "w0": {
       "initial": "c",
-      "final": "ong",
+      "final": "oeng",
       "tone": "4"
     },
     "w1": {
-      "initial": "w",
-      "final": "u",
+      "initial": "z",
+      "final": "e",
       "tone": "1"
     },
     "w2": {
-      "initial": "n",
-      "final": "aap",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "au",
-      "tone": "3"
-    }
-  },
-  {
-    "idiom": "打遊戲機",
-    "idiom2": "打游戲機",
-    "w0": {
       "initial": "d",
-      "final": "aa",
+      "final": "yun",
       "tone": "2"
     },
-    "w1": {
-      "initial": "j",
-      "final": "au",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "h",
-      "final": "ei",
-      "tone": "3"
-    },
     "w3": {
-      "initial": "g",
-      "final": "ei",
-      "tone": "1"
+      "initial": "t",
+      "final": "aan",
+      "tone": "3"
     }
   },
   {
@@ -20301,30 +29925,6 @@ const duplicates = [
       "initial": "s",
       "final": "i",
       "tone": "6"
-    }
-  },
-  {
-    "idiom": "大吃大喝",
-    "idiom2": "大喫大喝",
-    "w0": {
-      "initial": "d",
-      "final": "aai",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "ek",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "d",
-      "final": "aai",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "ot",
-      "tone": "3"
     }
   },
   {
@@ -20424,78 +30024,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "大模廝樣",
-    "idiom2": "大模屍樣",
-    "w0": {
-      "initial": "d",
-      "final": "aai",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "i",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "oeng",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "大模廝樣",
-    "idiom2": "大模斯樣",
-    "w0": {
-      "initial": "d",
-      "final": "aai",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "i",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "oeng",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "大模廝樣",
-    "idiom2": "大無私樣",
-    "w0": {
-      "initial": "d",
-      "final": "aai",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "i",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "oeng",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "大殺風景",
     "idiom2": "大煞風景",
     "w0": {
@@ -20544,30 +30072,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "單核細胞",
-    "idiom2": "單覈細胞",
-    "w0": {
-      "initial": "d",
-      "final": "aan",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "at",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "ai",
-      "tone": "3"
-    },
-    "w3": {
-      "initial": "b",
-      "final": "aau",
-      "tone": "1"
-    }
-  },
-  {
     "idiom": "搭橋舖路",
     "idiom2": "搭橋鋪路",
     "w0": {
@@ -20588,54 +30092,6 @@ const duplicates = [
     "w3": {
       "initial": "l",
       "final": "ou",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "得克薩斯",
-    "idiom2": "德克薩斯",
-    "w0": {
-      "initial": "d",
-      "final": "ak",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "ak",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "aat",
-      "tone": "3"
-    },
-    "w3": {
-      "initial": "s",
-      "final": "i",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "登峯造極",
-    "idiom2": "登峰造極",
-    "w0": {
-      "initial": "d",
-      "final": "ang",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "f",
-      "final": "ung",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "c",
-      "final": "ou",
-      "tone": "3"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "ik",
       "tone": "6"
     }
   },
@@ -20661,78 +30117,6 @@ const duplicates = [
       "initial": "m",
       "final": "i",
       "tone": "4"
-    }
-  },
-  {
-    "idiom": "丟橋扭擰",
-    "idiom2": "刁僑扭擰",
-    "w0": {
-      "initial": "d",
-      "final": "iu",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "k",
-      "final": "iu",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "n",
-      "final": "au",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "n",
-      "final": "ing",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "丟橋扭擰",
-    "idiom2": "刁喬扭擰",
-    "w0": {
-      "initial": "d",
-      "final": "iu",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "k",
-      "final": "iu",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "n",
-      "final": "au",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "n",
-      "final": "ing",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "丟橋扭擰",
-    "idiom2": "刁橋扭擰",
-    "w0": {
-      "initial": "d",
-      "final": "iu",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "k",
-      "final": "iu",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "n",
-      "final": "au",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "n",
-      "final": "ing",
-      "tone": "6"
     }
   },
   {
@@ -20784,27 +30168,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "代代平安",
-    "idiom2": "袋袋平安",
+    "idiom": "道聽途說",
+    "idiom2": "道聽塗說",
     "w0": {
       "initial": "d",
-      "final": "oi",
+      "final": "ou",
       "tone": "6"
     },
     "w1": {
-      "initial": "d",
-      "final": "oi",
-      "tone": "6"
+      "initial": "t",
+      "final": "ing",
+      "tone": "1"
     },
     "w2": {
-      "initial": "p",
-      "final": "ing",
+      "initial": "t",
+      "final": "ou",
       "tone": "4"
     },
     "w3": {
-      "initial": "o",
-      "final": "n",
-      "tone": "1"
+      "initial": "s",
+      "final": "yut",
+      "tone": "3"
     }
   },
   {
@@ -20829,6 +30213,30 @@ const duplicates = [
       "initial": "g",
       "final": "ing",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "東沙羣島",
+    "idiom2": "東沙群島",
+    "w0": {
+      "initial": "d",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
     }
   },
   {
@@ -20880,6 +30288,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "法羅羣島",
+    "idiom2": "法羅群島",
+    "w0": {
+      "initial": "f",
+      "final": "aat",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "o",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
+    }
+  },
+  {
     "idiom": "費盡唇舌",
     "idiom2": "費盡脣舌",
     "w0": {
@@ -20928,30 +30360,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "憤憤不平",
-    "idiom2": "忿忿不平",
-    "w0": {
-      "initial": "f",
-      "final": "an",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "f",
-      "final": "an",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "at",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "p",
-      "final": "ing",
-      "tone": "4"
-    }
-  },
-  {
     "idiom": "弗洛伊德",
     "idiom2": "弗落伊德",
     "w0": {
@@ -20976,56 +30384,32 @@ const duplicates = [
     }
   },
   {
-    "idiom": "蜚短流長",
-    "idiom2": "飛短留長",
-    "w0": {
-      "initial": "f",
-      "final": "ei",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "d",
-      "final": "yun",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "l",
-      "final": "au",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "c",
-      "final": "oeng",
-      "tone": "4"
-    }
-  },
-  {
-    "idiom": "飛短流長",
-    "idiom2": "飛短留長",
-    "w0": {
-      "initial": "f",
-      "final": "ei",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "d",
-      "final": "yun",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "l",
-      "final": "au",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "c",
-      "final": "oeng",
-      "tone": "4"
-    }
-  },
-  {
     "idiom": "飛短流長",
     "idiom2": "蜚短流長",
+    "w0": {
+      "initial": "f",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "yun",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "au",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "oeng",
+      "tone": "4"
+    }
+  },
+  {
+    "idiom": "飛短流長",
+    "idiom2": "飛短留長",
     "w0": {
       "initial": "f",
       "final": "ei",
@@ -21216,51 +30600,51 @@ const duplicates = [
     }
   },
   {
-    "idiom": "灰飛煙滅",
-    "idiom2": "灰飛菸滅",
+    "idiom": "虎頭海鵰",
+    "idiom2": "虎頭海雕",
     "w0": {
       "initial": "f",
-      "final": "ui",
-      "tone": "1"
+      "final": "u",
+      "tone": "2"
     },
     "w1": {
-      "initial": "f",
-      "final": "ei",
-      "tone": "1"
+      "initial": "t",
+      "final": "au",
+      "tone": "4"
     },
     "w2": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
+      "initial": "h",
+      "final": "oi",
+      "tone": "2"
     },
     "w3": {
-      "initial": "m",
-      "final": "it",
-      "tone": "6"
+      "initial": "d",
+      "final": "iu",
+      "tone": "1"
     }
   },
   {
-    "idiom": "烽煙四起",
-    "idiom2": "烽菸四起",
+    "idiom": "峯峯礦區",
+    "idiom2": "峰峰礦區",
     "w0": {
       "initial": "f",
       "final": "ung",
       "tone": "1"
     },
     "w1": {
-      "initial": "j",
-      "final": "in",
+      "initial": "f",
+      "final": "ung",
       "tone": "1"
     },
     "w2": {
-      "initial": "s",
-      "final": "ei",
+      "initial": "kw",
+      "final": "ong",
       "tone": "3"
     },
     "w3": {
-      "initial": "h",
-      "final": "ei",
-      "tone": "2"
+      "initial": "k",
+      "final": "eoi",
+      "tone": "1"
     }
   },
   {
@@ -21333,30 +30717,6 @@ const duplicates = [
       "initial": "h",
       "final": "oeng",
       "tone": "1"
-    }
-  },
-  {
-    "idiom": "隔三差五",
-    "idiom2": "隔三叉五",
-    "w0": {
-      "initial": "g",
-      "final": "aak",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "aam",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "c",
-      "final": "aa",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "",
-      "final": "ng",
-      "tone": "5"
     }
   },
   {
@@ -21504,30 +30864,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "鷄手鴨腳",
-    "idiom2": "雞手鴨腳",
-    "w0": {
-      "initial": "g",
-      "final": "ai",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "au",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "a",
-      "final": "ap",
-      "tone": "3"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "oek",
-      "tone": "3"
-    }
-  },
-  {
     "idiom": "金櫃石室",
     "idiom2": "金匱石室",
     "w0": {
@@ -21672,6 +31008,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "幾內亞灣",
+    "idiom2": "畿內亞灣",
+    "w0": {
+      "initial": "g",
+      "final": "ei",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "n",
+      "final": "oi",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "a",
+      "final": "a",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "w",
+      "final": "aan",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "激進分子",
     "idiom2": "激進份子",
     "w0": {
@@ -21693,30 +31053,6 @@ const duplicates = [
       "initial": "z",
       "final": "i",
       "tone": "2"
-    }
-  },
-  {
-    "idiom": "見風使舵",
-    "idiom2": "見風駛舵",
-    "w0": {
-      "initial": "g",
-      "final": "in",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "f",
-      "final": "ung",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "ai",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "t",
-      "final": "o",
-      "tone": "4"
     }
   },
   {
@@ -21840,51 +31176,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "高爾基體",
-    "idiom2": "高爾機體",
+    "idiom": "高峯會議",
+    "idiom2": "高峰會議",
     "w0": {
       "initial": "g",
       "final": "ou",
       "tone": "1"
     },
     "w1": {
+      "initial": "f",
+      "final": "ung",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "w",
+      "final": "ui",
+      "tone": "6"
+    },
+    "w3": {
       "initial": "j",
       "final": "i",
       "tone": "5"
-    },
-    "w2": {
-      "initial": "g",
-      "final": "ei",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "t",
-      "final": "ai",
-      "tone": "2"
-    }
-  },
-  {
-    "idiom": "歸根到底",
-    "idiom2": "歸根到柢",
-    "w0": {
-      "initial": "gw",
-      "final": "ai",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "g",
-      "final": "an",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "d",
-      "final": "ou",
-      "tone": "3"
-    },
-    "w3": {
-      "initial": "d",
-      "final": "ai",
-      "tone": "2"
     }
   },
   {
@@ -21912,30 +31224,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "君臨天下",
-    "idiom2": "君林天下",
-    "w0": {
-      "initial": "gw",
-      "final": "an",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "l",
-      "final": "am",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "t",
-      "final": "in",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "骨瘦如豺",
     "idiom2": "骨瘦如柴",
     "w0": {
@@ -21957,30 +31245,6 @@ const duplicates = [
       "initial": "c",
       "final": "aai",
       "tone": "4"
-    }
-  },
-  {
-    "idiom": "過眼雲煙",
-    "idiom2": "過眼雲菸",
-    "w0": {
-      "initial": "gw",
-      "final": "o",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "ng",
-      "final": "aan",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "w",
-      "final": "an",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
     }
   },
   {
@@ -22056,8 +31320,32 @@ const duplicates = [
     }
   },
   {
-    "idiom": "鹹魚翻身",
-    "idiom2": "鹹魚返身",
+    "idiom": "鹹鏡南道",
+    "idiom2": "咸鏡南道",
+    "w0": {
+      "initial": "h",
+      "final": "aam",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "g",
+      "final": "eng",
+      "tone": "3"
+    },
+    "w2": {
+      "initial": "n",
+      "final": "aam",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "咸與維新",
+    "idiom2": "鹹與維新",
     "w0": {
       "initial": "h",
       "final": "aam",
@@ -22066,12 +31354,12 @@ const duplicates = [
     "w1": {
       "initial": "j",
       "final": "yu",
-      "tone": "2"
+      "tone": "5"
     },
     "w2": {
-      "initial": "f",
-      "final": "aan",
-      "tone": "1"
+      "initial": "w",
+      "final": "ai",
+      "tone": "4"
     },
     "w3": {
       "initial": "s",
@@ -22128,6 +31416,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "含糊其詞",
+    "idiom2": "含糊其辭",
+    "w0": {
+      "initial": "h",
+      "final": "am",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "w",
+      "final": "u",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "k",
+      "final": "ei",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "i",
+      "tone": "4"
+    }
+  },
+  {
     "idiom": "行動計劃",
     "idiom2": "行動計畫",
     "w0": {
@@ -22152,8 +31464,8 @@ const duplicates = [
     }
   },
   {
-    "idiom": "恒生銀行",
-    "idiom2": "恆生銀行",
+    "idiom": "恆生銀行",
+    "idiom2": "恒生銀行",
     "w0": {
       "initial": "h",
       "final": "ang",
@@ -22416,30 +31728,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "核子武器",
-    "idiom2": "覈子武器",
-    "w0": {
-      "initial": "h",
-      "final": "at",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "z",
-      "final": "i",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "5"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "ei",
-      "tone": "3"
-    }
-  },
-  {
     "idiom": "核子試爆",
     "idiom2": "覈子試爆",
     "w0": {
@@ -22461,30 +31749,6 @@ const duplicates = [
       "initial": "b",
       "final": "aau",
       "tone": "3"
-    }
-  },
-  {
-    "idiom": "核子戰爭",
-    "idiom2": "覈子戰爭",
-    "w0": {
-      "initial": "h",
-      "final": "at",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "z",
-      "final": "i",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "z",
-      "final": "in",
-      "tone": "3"
-    },
-    "w3": {
-      "initial": "z",
-      "final": "ang",
-      "tone": "1"
     }
   },
   {
@@ -22536,6 +31800,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "口腹之慾",
+    "idiom2": "口腹之欲",
+    "w0": {
+      "initial": "h",
+      "final": "au",
+      "tone": "2"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "uk",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "z",
+      "final": "i",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "j",
+      "final": "uk",
+      "tone": "6"
+    }
+  },
+  {
     "idiom": "希耳伯特",
     "idiom2": "希爾伯特",
     "w0": {
@@ -22557,30 +31845,6 @@ const duplicates = [
       "initial": "d",
       "final": "ak",
       "tone": "6"
-    }
-  },
-  {
-    "idiom": "希奇古怪",
-    "idiom2": "稀奇古怪",
-    "w0": {
-      "initial": "h",
-      "final": "ei",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "k",
-      "final": "ei",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "g",
-      "final": "u",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "gw",
-      "final": "aai",
-      "tone": "3"
     }
   },
   {
@@ -22632,30 +31896,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "吃啞巴虧",
-    "idiom2": "喫啞巴虧",
-    "w0": {
-      "initial": "h",
-      "final": "ek",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "a",
-      "final": "a",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "aa",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "kw",
-      "final": "ai",
-      "tone": "1"
-    }
-  },
-  {
     "idiom": "吃飽撐着",
     "idiom2": "喫飽撐着",
     "w0": {
@@ -22680,27 +31920,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "吃後悔藥",
-    "idiom2": "喫後悔藥",
+    "idiom": "吃苦耐勞",
+    "idiom2": "喫苦耐勞",
     "w0": {
       "initial": "h",
       "final": "ek",
       "tone": "3"
     },
     "w1": {
-      "initial": "h",
-      "final": "au",
-      "tone": "6"
+      "initial": "f",
+      "final": "u",
+      "tone": "2"
     },
     "w2": {
-      "initial": "f",
-      "final": "ui",
-      "tone": "3"
+      "initial": "n",
+      "final": "oi",
+      "tone": "6"
     },
     "w3": {
-      "initial": "j",
-      "final": "oek",
-      "tone": "6"
+      "initial": "l",
+      "final": "ou",
+      "tone": "4"
     }
   },
   {
@@ -22724,54 +31964,6 @@ const duplicates = [
     "w3": {
       "initial": "l",
       "final": "aat",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "吃喝嫖賭",
-    "idiom2": "喫喝嫖賭",
-    "w0": {
-      "initial": "h",
-      "final": "ek",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "ot",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "p",
-      "final": "iu",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "d",
-      "final": "ou",
-      "tone": "2"
-    }
-  },
-  {
-    "idiom": "吃喝玩樂",
-    "idiom2": "喫喝玩樂",
-    "w0": {
-      "initial": "h",
-      "final": "ek",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "ot",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "w",
-      "final": "un",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "l",
-      "final": "ok",
       "tone": "6"
     }
   },
@@ -22800,104 +31992,56 @@ const duplicates = [
     }
   },
   {
-    "idiom": "吃裏扒外",
-    "idiom2": "喫裏扒外",
-    "w0": {
-      "initial": "h",
-      "final": "ek",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "l",
-      "final": "eoi",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "p",
-      "final": "aa",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "ng",
-      "final": "oi",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "吃裏扒外",
-    "idiom2": "喫裏爬外",
-    "w0": {
-      "initial": "h",
-      "final": "ek",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "l",
-      "final": "eoi",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "p",
-      "final": "aa",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "ng",
-      "final": "oi",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "吃裏爬外",
-    "idiom2": "喫裏扒外",
-    "w0": {
-      "initial": "h",
-      "final": "ek",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "l",
-      "final": "eoi",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "p",
-      "final": "aa",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "ng",
-      "final": "oi",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "吃裏爬外",
-    "idiom2": "喫裏爬外",
-    "w0": {
-      "initial": "h",
-      "final": "ek",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "l",
-      "final": "eoi",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "p",
-      "final": "aa",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "ng",
-      "final": "oi",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "吃裏爬外",
     "idiom2": "吃裏扒外",
+    "w0": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "eoi",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "p",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "ng",
+      "final": "oi",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "吃裏爬外",
+    "idiom2": "喫裏扒外",
+    "w0": {
+      "initial": "h",
+      "final": "ek",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "eoi",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "p",
+      "final": "aa",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "ng",
+      "final": "oi",
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "吃裏爬外",
+    "idiom2": "喫裏爬外",
     "w0": {
       "initial": "h",
       "final": "ek",
@@ -22968,6 +32112,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "興隆臺區",
+    "idiom2": "興隆台區",
+    "w0": {
+      "initial": "h",
+      "final": "ing",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "l",
+      "final": "ung",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "k",
+      "final": "eoi",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "興高彩烈",
     "idiom2": "興高采烈",
     "w0": {
@@ -22992,8 +32160,8 @@ const duplicates = [
     }
   },
   {
-    "idiom": "慶尚北道",
-    "idiom2": "慶尙北道",
+    "idiom": "慶尙北道",
+    "idiom2": "慶尚北道",
     "w0": {
       "initial": "h",
       "final": "ing",
@@ -23064,27 +32232,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "開誠布公",
-    "idiom2": "開誠佈公",
+    "idiom": "鄉里鬼鬼",
+    "idiom2": "鄉裏鬼鬼",
     "w0": {
       "initial": "h",
-      "final": "oi",
+      "final": "oeng",
       "tone": "1"
     },
     "w1": {
-      "initial": "s",
-      "final": "ing",
-      "tone": "4"
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
     },
     "w2": {
-      "initial": "b",
-      "final": "ou",
-      "tone": "3"
+      "initial": "gw",
+      "final": "ai",
+      "tone": "2"
     },
     "w3": {
-      "initial": "g",
-      "final": "ung",
-      "tone": "1"
+      "initial": "gw",
+      "final": "ai",
+      "tone": "2"
     }
   },
   {
@@ -23112,27 +32280,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "好吃懶做",
-    "idiom2": "好喫懶做",
+    "idiom": "皓齒硃唇",
+    "idiom2": "皓齒朱脣",
     "w0": {
       "initial": "h",
       "final": "ou",
-      "tone": "3"
+      "tone": "6"
     },
     "w1": {
-      "initial": "h",
-      "final": "ek",
-      "tone": "3"
+      "initial": "c",
+      "final": "i",
+      "tone": "2"
     },
     "w2": {
-      "initial": "l",
-      "final": "aan",
-      "tone": "5"
+      "initial": "z",
+      "final": "yu",
+      "tone": "1"
     },
     "w3": {
-      "initial": "z",
-      "final": "ou",
-      "tone": "6"
+      "initial": "s",
+      "final": "eon",
+      "tone": "4"
     }
   },
   {
@@ -23175,78 +32343,6 @@ const duplicates = [
     "w2": {
       "initial": "g",
       "final": "at",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "s",
-      "final": "iu",
-      "tone": "2"
-    }
-  },
-  {
-    "idiom": "殷鑒不遠",
-    "idiom2": "殷鑑不遠",
-    "w0": {
-      "initial": "j",
-      "final": "an",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "g",
-      "final": "aam",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "at",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "yun",
-      "tone": "5"
-    }
-  },
-  {
-    "idiom": "人工授精",
-    "idiom2": "人工受精",
-    "w0": {
-      "initial": "j",
-      "final": "an",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "g",
-      "final": "ung",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "au",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "z",
-      "final": "ing",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "人煙稀少",
-    "idiom2": "人菸稀少",
-    "w0": {
-      "initial": "j",
-      "final": "an",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "h",
-      "final": "ei",
       "tone": "1"
     },
     "w3": {
@@ -23352,27 +32448,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "一飛沖天",
-    "idiom2": "一飛衝天",
+    "idiom": "一唱三歎",
+    "idiom2": "一唱三嘆",
     "w0": {
       "initial": "j",
       "final": "at",
       "tone": "1"
     },
     "w1": {
-      "initial": "f",
-      "final": "ei",
-      "tone": "1"
+      "initial": "c",
+      "final": "oeng",
+      "tone": "3"
     },
     "w2": {
-      "initial": "c",
-      "final": "ung",
+      "initial": "s",
+      "final": "aam",
       "tone": "1"
     },
     "w3": {
       "initial": "t",
-      "final": "in",
-      "tone": "1"
+      "final": "aan",
+      "tone": "3"
     }
   },
   {
@@ -23448,27 +32544,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "一箭雙雕",
-    "idiom2": "一箭雙鵰",
+    "idiom": "一梯兩伙",
+    "idiom2": "一梯兩夥",
     "w0": {
       "initial": "j",
       "final": "at",
       "tone": "1"
     },
     "w1": {
-      "initial": "z",
-      "final": "in",
-      "tone": "3"
+      "initial": "t",
+      "final": "ai",
+      "tone": "1"
     },
     "w2": {
-      "initial": "s",
+      "initial": "l",
       "final": "oeng",
-      "tone": "1"
+      "tone": "5"
     },
     "w3": {
-      "initial": "d",
-      "final": "iu",
-      "tone": "1"
+      "initial": "f",
+      "final": "o",
+      "tone": "2"
     }
   },
   {
@@ -23640,30 +32736,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "有緣無分",
-    "idiom2": "有緣無份",
-    "w0": {
-      "initial": "j",
-      "final": "au",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "yun",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "f",
-      "final": "an",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "耶酥會士",
     "idiom2": "耶穌會士",
     "w0": {
@@ -23685,54 +32757,6 @@ const duplicates = [
       "initial": "s",
       "final": "i",
       "tone": "6"
-    }
-  },
-  {
-    "idiom": "惹是惹非",
-    "idiom2": "惹事惹非",
-    "w0": {
-      "initial": "j",
-      "final": "e",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "i",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "e",
-      "tone": "5"
-    },
-    "w3": {
-      "initial": "f",
-      "final": "ei",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "惹是生非",
-    "idiom2": "惹事生非",
-    "w0": {
-      "initial": "j",
-      "final": "e",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "i",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "ang",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "f",
-      "final": "ei",
-      "tone": "1"
     }
   },
   {
@@ -23780,30 +32804,6 @@ const duplicates = [
     "w3": {
       "initial": "a",
       "final": "ai",
-      "tone": "4"
-    }
-  },
-  {
-    "idiom": "咦咦哽哽",
-    "idiom2": "咦咿哽哽",
-    "w0": {
-      "initial": "j",
-      "final": "i",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "i",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "a",
-      "final": "ng",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "a",
-      "final": "ng",
       "tone": "4"
     }
   },
@@ -23880,8 +32880,8 @@ const duplicates = [
     }
   },
   {
-    "idiom": "躽胸突肚",
-    "idiom2": "躽胸凸肚",
+    "idiom": "躽胸凸肚",
+    "idiom2": "躽胸突肚",
     "w0": {
       "initial": "j",
       "final": "in",
@@ -24048,27 +33048,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "用戶界面",
-    "idiom2": "用戶介面",
+    "idiom": "沃羅湼日",
+    "idiom2": "沃羅涅日",
     "w0": {
       "initial": "j",
-      "final": "ung",
-      "tone": "6"
+      "final": "uk",
+      "tone": "1"
     },
     "w1": {
-      "initial": "w",
-      "final": "u",
-      "tone": "6"
+      "initial": "l",
+      "final": "o",
+      "tone": "4"
     },
     "w2": {
-      "initial": "g",
-      "final": "aai",
-      "tone": "3"
+      "initial": "n",
+      "final": "ip",
+      "tone": "6"
     },
     "w3": {
-      "initial": "m",
-      "final": "in",
-      "tone": "2"
+      "initial": "j",
+      "final": "at",
+      "tone": "6"
     }
   },
   {
@@ -24096,6 +33096,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "㾓㾓痺痺",
+    "idiom2": "㾓㾓痹痹",
+    "w0": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "ei",
+      "tone": "3"
+    },
+    "w3": {
+      "initial": "b",
+      "final": "ei",
+      "tone": "3"
+    }
+  },
+  {
     "idiom": "紈褲子弟",
     "idiom2": "紈絝子弟",
     "w0": {
@@ -24120,80 +33144,56 @@ const duplicates = [
     }
   },
   {
-    "idiom": "原核細胞",
-    "idiom2": "原覈細胞",
+    "idiom": "紈褲子弟",
+    "idiom2": "紈袴子弟",
     "w0": {
       "initial": "j",
       "final": "yun",
       "tone": "4"
     },
     "w1": {
-      "initial": "h",
-      "final": "at",
-      "tone": "6"
+      "initial": "f",
+      "final": "u",
+      "tone": "3"
     },
     "w2": {
-      "initial": "s",
+      "initial": "z",
+      "final": "i",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "d",
       "final": "ai",
-      "tone": "3"
+      "tone": "6"
+    }
+  },
+  {
+    "idiom": "元元本本",
+    "idiom2": "原原本本",
+    "w0": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "4"
+    },
+    "w1": {
+      "initial": "j",
+      "final": "yun",
+      "tone": "4"
+    },
+    "w2": {
+      "initial": "b",
+      "final": "un",
+      "tone": "2"
     },
     "w3": {
       "initial": "b",
-      "final": "aau",
-      "tone": "1"
+      "final": "un",
+      "tone": "2"
     }
   },
   {
     "idiom": "元元本本",
     "idiom2": "源源本本",
-    "w0": {
-      "initial": "j",
-      "final": "yun",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "yun",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "un",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "b",
-      "final": "un",
-      "tone": "2"
-    }
-  },
-  {
-    "idiom": "原原本本",
-    "idiom2": "源源本本",
-    "w0": {
-      "initial": "j",
-      "final": "yun",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "yun",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "un",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "b",
-      "final": "un",
-      "tone": "2"
-    }
-  },
-  {
-    "idiom": "原原本本",
-    "idiom2": "元元本本",
     "w0": {
       "initial": "j",
       "final": "yun",
@@ -24237,30 +33237,6 @@ const duplicates = [
       "initial": "h",
       "final": "ek",
       "tone": "3"
-    }
-  },
-  {
-    "idiom": "卡布奇諾",
-    "idiom2": "卡布其諾",
-    "w0": {
-      "initial": "k",
-      "final": "aa",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "b",
-      "final": "ou",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "k",
-      "final": "ei",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "n",
-      "final": "ok",
-      "tone": "6"
     }
   },
   {
@@ -24336,50 +33312,50 @@ const duplicates = [
     }
   },
   {
-    "idiom": "躝屍䞘路",
-    "idiom2": "躝屍趌路",
+    "idiom": "窮鼠嚙狸",
+    "idiom2": "窮鼠齧狸",
     "w0": {
-      "initial": "l",
-      "final": "aan",
-      "tone": "1"
+      "initial": "k",
+      "final": "ung",
+      "tone": "4"
     },
     "w1": {
       "initial": "s",
-      "final": "i",
-      "tone": "1"
+      "final": "yu",
+      "tone": "2"
     },
     "w2": {
-      "initial": "g",
-      "final": "at",
+      "initial": "j",
+      "final": "it",
       "tone": "6"
     },
     "w3": {
       "initial": "l",
-      "final": "ou",
-      "tone": "6"
+      "final": "ei",
+      "tone": "4"
     }
   },
   {
-    "idiom": "躝屍䞘路",
-    "idiom2": "躝屍趷路",
+    "idiom": "羣衆運動",
+    "idiom2": "群衆運動",
     "w0": {
-      "initial": "l",
-      "final": "aan",
-      "tone": "1"
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
     },
     "w1": {
-      "initial": "s",
-      "final": "i",
-      "tone": "1"
+      "initial": "z",
+      "final": "ung",
+      "tone": "3"
     },
     "w2": {
-      "initial": "g",
-      "final": "at",
+      "initial": "w",
+      "final": "an",
       "tone": "6"
     },
     "w3": {
-      "initial": "l",
-      "final": "ou",
+      "initial": "d",
+      "final": "ung",
       "tone": "6"
     }
   },
@@ -24576,30 +33552,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "離行離列",
-    "idiom2": "離行離迾",
-    "w0": {
-      "initial": "l",
-      "final": "ei",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "ong",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "l",
-      "final": "ei",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "l",
-      "final": "aat",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "裡應外合",
     "idiom2": "裏應外合",
     "w0": {
@@ -24696,8 +33648,8 @@ const duplicates = [
     }
   },
   {
-    "idiom": "羅徹斯特",
-    "idiom2": "羅切斯特",
+    "idiom": "羅切斯特",
+    "idiom2": "羅徹斯特",
     "w0": {
       "initial": "l",
       "final": "o",
@@ -24741,54 +33693,6 @@ const duplicates = [
       "initial": "h",
       "final": "ak",
       "tone": "1"
-    }
-  },
-  {
-    "idiom": "落雨斯溼",
-    "idiom2": "落雨絲溼",
-    "w0": {
-      "initial": "l",
-      "final": "ok",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "yu",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "i",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "s",
-      "final": "ap",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "鋃鐺入獄",
-    "idiom2": "琅璫入獄",
-    "w0": {
-      "initial": "l",
-      "final": "ong",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "d",
-      "final": "ong",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "ap",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "uk",
-      "tone": "6"
     }
   },
   {
@@ -24864,8 +33768,32 @@ const duplicates = [
     }
   },
   {
-    "idiom": "曼徹斯特",
-    "idiom2": "曼切斯特",
+    "idiom": "邁杜古裏",
+    "idiom2": "邁杜古里",
+    "w0": {
+      "initial": "m",
+      "final": "aai",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "6"
+    },
+    "w2": {
+      "initial": "g",
+      "final": "u",
+      "tone": "2"
+    },
+    "w3": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "曼切斯特",
+    "idiom2": "曼徹斯特",
     "w0": {
       "initial": "m",
       "final": "aan",
@@ -25200,150 +34128,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "杳無人煙",
-    "idiom2": "杳無人菸",
-    "w0": {
-      "initial": "m",
-      "final": "iu",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "an",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "杳無人煙",
-    "idiom2": "渺無人菸",
-    "w0": {
-      "initial": "m",
-      "final": "iu",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "an",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "渺無人煙",
-    "idiom2": "杳無人菸",
-    "w0": {
-      "initial": "m",
-      "final": "iu",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "an",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "渺無人煙",
-    "idiom2": "渺無人菸",
-    "w0": {
-      "initial": "m",
-      "final": "iu",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "an",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "渺無人煙",
-    "idiom2": "杳無人煙",
-    "w0": {
-      "initial": "m",
-      "final": "iu",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "an",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "無煙大炮",
-    "idiom2": "無菸大炮",
-    "w0": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "d",
-      "final": "aai",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "p",
-      "final": "au",
-      "tone": "3"
-    }
-  },
-  {
     "idiom": "無業遊民",
     "idiom2": "無業游民",
     "w0": {
@@ -25392,30 +34176,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "毛里求斯",
-    "idiom2": "毛里裘斯",
-    "w0": {
-      "initial": "m",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "l",
-      "final": "ei",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "k",
-      "final": "au",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "s",
-      "final": "i",
-      "tone": "1"
-    }
-  },
-  {
     "idiom": "無精打彩",
     "idiom2": "無精打采",
     "w0": {
@@ -25440,26 +34200,26 @@ const duplicates = [
     }
   },
   {
-    "idiom": "沒吃沒穿",
-    "idiom2": "沒喫沒穿",
+    "idiom": "霧裡看花",
+    "idiom2": "霧裏看花",
     "w0": {
       "initial": "m",
-      "final": "ut",
+      "final": "ou",
       "tone": "6"
     },
     "w1": {
-      "initial": "h",
-      "final": "ek",
-      "tone": "3"
+      "initial": "l",
+      "final": "eoi",
+      "tone": "5"
     },
     "w2": {
-      "initial": "m",
-      "final": "ut",
-      "tone": "6"
+      "initial": "h",
+      "final": "on",
+      "tone": "3"
     },
     "w3": {
-      "initial": "c",
-      "final": "yun",
+      "initial": "f",
+      "final": "aa",
       "tone": "1"
     }
   },
@@ -25584,51 +34344,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "五勞七傷",
-    "idiom2": "五癆七傷",
-    "w0": {
-      "initial": "",
-      "final": "ng",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "l",
-      "final": "ou",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "c",
-      "final": "at",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "s",
-      "final": "oeng",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "眼見工夫",
-    "idiom2": "眼見功夫",
+    "idiom": "硬着頭皮",
+    "idiom2": "硬著頭皮",
     "w0": {
       "initial": "ng",
-      "final": "aan",
-      "tone": "5"
+      "final": "aang",
+      "tone": "6"
     },
     "w1": {
-      "initial": "g",
-      "final": "in",
-      "tone": "3"
+      "initial": "z",
+      "final": "oek",
+      "tone": "6"
     },
     "w2": {
-      "initial": "g",
-      "final": "ung",
-      "tone": "1"
+      "initial": "t",
+      "final": "au",
+      "tone": "4"
     },
     "w3": {
-      "initial": "f",
-      "final": "u",
-      "tone": "1"
+      "initial": "p",
+      "final": "ei",
+      "tone": "4"
     }
   },
   {
@@ -25680,54 +34416,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "臥薪嘗膽",
-    "idiom2": "臥薪嚐膽",
-    "w0": {
-      "initial": "ng",
-      "final": "o",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "an",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "oeng",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "d",
-      "final": "aam",
-      "tone": "2"
-    }
-  },
-  {
-    "idiom": "念念有詞",
-    "idiom2": "唸唸有詞",
-    "w0": {
-      "initial": "n",
-      "final": "im",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "n",
-      "final": "im",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "au",
-      "tone": "5"
-    },
-    "w3": {
-      "initial": "c",
-      "final": "i",
-      "tone": "4"
-    }
-  },
-  {
     "idiom": "安營扎寨",
     "idiom2": "安營紮寨",
     "w0": {
@@ -25776,30 +34464,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "娉婷倓定",
-    "idiom2": "娉婷淡定",
-    "w0": {
-      "initial": "p",
-      "final": "ing",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "t",
-      "final": "ing",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "d",
-      "final": "aam",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "d",
-      "final": "ing",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "破釜沈舟",
     "idiom2": "破釜沉舟",
     "w0": {
@@ -25821,30 +34485,6 @@ const duplicates = [
       "initial": "z",
       "final": "au",
       "tone": "1"
-    }
-  },
-  {
-    "idiom": "盤滿鉢滿",
-    "idiom2": "盆滿鉢滿",
-    "w0": {
-      "initial": "p",
-      "final": "un",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "m",
-      "final": "un",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "ut",
-      "tone": "3"
-    },
-    "w3": {
-      "initial": "m",
-      "final": "un",
-      "tone": "5"
     }
   },
   {
@@ -25896,6 +34536,54 @@ const duplicates = [
     }
   },
   {
+    "idiom": "沙煲甖罉",
+    "idiom2": "砂煲罌罉",
+    "w0": {
+      "initial": "s",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "a",
+      "final": "ang",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "aang",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "沙煲罌罉",
+    "idiom2": "砂煲罌罉",
+    "w0": {
+      "initial": "s",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "a",
+      "final": "ang",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "aang",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "沙煲罌罉",
     "idiom2": "沙煲甖罉",
     "w0": {
@@ -25921,6 +34609,30 @@ const duplicates = [
   },
   {
     "idiom": "砂煲甖罉",
+    "idiom2": "砂煲罌罉",
+    "w0": {
+      "initial": "s",
+      "final": "aa",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "b",
+      "final": "ou",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "a",
+      "final": "ang",
+      "tone": "1"
+    },
+    "w3": {
+      "initial": "c",
+      "final": "aang",
+      "tone": "1"
+    }
+  },
+  {
+    "idiom": "砂煲甖罉",
     "idiom2": "沙煲甖罉",
     "w0": {
       "initial": "s",
@@ -25968,99 +34680,123 @@ const duplicates = [
     }
   },
   {
-    "idiom": "砂煲罌罉",
-    "idiom2": "沙煲甖罉",
+    "idiom": "烚下烚下",
+    "idiom2": "拾下拾下",
     "w0": {
       "initial": "s",
-      "final": "aa",
-      "tone": "1"
+      "final": "aap",
+      "tone": "6"
     },
     "w1": {
-      "initial": "b",
-      "final": "ou",
-      "tone": "1"
+      "initial": "h",
+      "final": "aa",
+      "tone": "5"
     },
     "w2": {
-      "initial": "a",
-      "final": "ang",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "c",
-      "final": "aang",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "砂煲罌罉",
-    "idiom2": "沙煲罌罉",
-    "w0": {
       "initial": "s",
-      "final": "aa",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "b",
-      "final": "ou",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "a",
-      "final": "ang",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "c",
-      "final": "aang",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "砂煲罌罉",
-    "idiom2": "砂煲甖罉",
-    "w0": {
-      "initial": "s",
-      "final": "aa",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "b",
-      "final": "ou",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "a",
-      "final": "ang",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "c",
-      "final": "aang",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "沙塵白攉",
-    "idiom2": "沙塵白霍",
-    "w0": {
-      "initial": "s",
-      "final": "aa",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "c",
-      "final": "an",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "aak",
+      "final": "aap",
       "tone": "6"
     },
     "w3": {
-      "initial": "f",
-      "final": "ok",
-      "tone": "3"
+      "initial": "h",
+      "final": "aa",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "烚下烚下",
+    "idiom2": "煠下煠下",
+    "w0": {
+      "initial": "s",
+      "final": "aap",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "aap",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "烚下烚下",
+    "idiom2": "熠下熠下",
+    "w0": {
+      "initial": "s",
+      "final": "aap",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "aap",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "烚下烚下",
+    "idiom2": "霎下霎下",
+    "w0": {
+      "initial": "s",
+      "final": "aap",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "aap",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "5"
+    }
+  },
+  {
+    "idiom": "烚下烚下",
+    "idiom2": "霎吓霎吓",
+    "w0": {
+      "initial": "s",
+      "final": "aap",
+      "tone": "6"
+    },
+    "w1": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "5"
+    },
+    "w2": {
+      "initial": "s",
+      "final": "aap",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "h",
+      "final": "aa",
+      "tone": "5"
     }
   },
   {
@@ -26112,30 +34848,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "深海煙囪",
-    "idiom2": "深海菸囪",
-    "w0": {
-      "initial": "s",
-      "final": "am",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "oi",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "c",
-      "final": "ung",
-      "tone": "1"
-    }
-  },
-  {
     "idiom": "甚麼時候",
     "idiom2": "什麼時候",
     "w0": {
@@ -26184,30 +34896,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "新畿內亞",
-    "idiom2": "新幾內亞",
-    "w0": {
-      "initial": "s",
-      "final": "an",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "g",
-      "final": "ei",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "n",
-      "final": "oi",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "a",
-      "final": "a",
-      "tone": "3"
-    }
-  },
-  {
     "idiom": "新聞周刊",
     "idiom2": "新聞週刊",
     "w0": {
@@ -26232,54 +34920,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "新仇舊恨",
-    "idiom2": "新愁舊恨",
-    "w0": {
-      "initial": "s",
-      "final": "an",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "au",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "g",
-      "final": "au",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "an",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "神鵰俠侶",
-    "idiom2": "神雕俠侶",
-    "w0": {
-      "initial": "s",
-      "final": "an",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "d",
-      "final": "iu",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "h",
-      "final": "ap",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "l",
-      "final": "eoi",
-      "tone": "5"
-    }
-  },
-  {
     "idiom": "蹭吃蹭喝",
     "idiom2": "蹭喫蹭喝",
     "w0": {
@@ -26301,30 +34941,6 @@ const duplicates = [
       "initial": "h",
       "final": "ot",
       "tone": "3"
-    }
-  },
-  {
-    "idiom": "溼水欖核",
-    "idiom2": "溼水欖覈",
-    "w0": {
-      "initial": "s",
-      "final": "ap",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "eoi",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "l",
-      "final": "aam",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "w",
-      "final": "at",
-      "tone": "6"
     }
   },
   {
@@ -26400,6 +35016,30 @@ const duplicates = [
     }
   },
   {
+    "idiom": "四方臺區",
+    "idiom2": "四方台區",
+    "w0": {
+      "initial": "s",
+      "final": "ei",
+      "tone": "3"
+    },
+    "w1": {
+      "initial": "f",
+      "final": "ong",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "t",
+      "final": "oi",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "k",
+      "final": "eoi",
+      "tone": "1"
+    }
+  },
+  {
     "idiom": "石嘴山區",
     "idiom2": "石咀山區",
     "w0": {
@@ -26424,8 +35064,8 @@ const duplicates = [
     }
   },
   {
-    "idiom": "石嘴山市",
-    "idiom2": "石咀山市",
+    "idiom": "石咀山市",
+    "idiom2": "石嘴山市",
     "w0": {
       "initial": "s",
       "final": "ek",
@@ -26448,27 +35088,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "水洩不通",
-    "idiom2": "水泄不通",
+    "idiom": "巽他羣島",
+    "idiom2": "巽他群島",
     "w0": {
       "initial": "s",
-      "final": "eoi",
-      "tone": "2"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "it",
+      "final": "eon",
       "tone": "3"
     },
-    "w2": {
-      "initial": "b",
-      "final": "at",
+    "w1": {
+      "initial": "t",
+      "final": "aa",
       "tone": "1"
     },
+    "w2": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
     "w3": {
-      "initial": "t",
-      "final": "ung",
-      "tone": "1"
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
     }
   },
   {
@@ -26592,32 +35232,8 @@ const duplicates = [
     }
   },
   {
-    "idiom": "司法覆核",
-    "idiom2": "司法覆覈",
-    "w0": {
-      "initial": "s",
-      "final": "i",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "f",
-      "final": "aat",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "f",
-      "final": "uk",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "at",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "斯芬克斯",
-    "idiom2": "斯芬克司",
+    "idiom": "斯芬克司",
+    "idiom2": "斯芬克斯",
     "w0": {
       "initial": "s",
       "final": "i",
@@ -26637,6 +35253,30 @@ const duplicates = [
       "initial": "s",
       "final": "i",
       "tone": "1"
+    }
+  },
+  {
+    "idiom": "斯普利特",
+    "idiom2": "施普利特",
+    "w0": {
+      "initial": "s",
+      "final": "i",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "p",
+      "final": "ou",
+      "tone": "2"
+    },
+    "w2": {
+      "initial": "l",
+      "final": "ei",
+      "tone": "6"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ak",
+      "tone": "6"
     }
   },
   {
@@ -26661,54 +35301,6 @@ const duplicates = [
       "initial": "c",
       "final": "aan",
       "tone": "1"
-    }
-  },
-  {
-    "idiom": "食慾不振",
-    "idiom2": "食欲不振",
-    "w0": {
-      "initial": "s",
-      "final": "ik",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "uk",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "at",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "z",
-      "final": "an",
-      "tone": "3"
-    }
-  },
-  {
-    "idiom": "盛氣凌人",
-    "idiom2": "盛氣淩人",
-    "w0": {
-      "initial": "s",
-      "final": "ing",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "h",
-      "final": "ei",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "l",
-      "final": "ing",
-      "tone": "4"
-    },
-    "w3": {
-      "initial": "j",
-      "final": "an",
-      "tone": "4"
     }
   },
   {
@@ -26808,51 +35400,51 @@ const duplicates = [
     }
   },
   {
-    "idiom": "尚方寶劍",
-    "idiom2": "上方寶劍",
+    "idiom": "甦家屯區",
+    "idiom2": "蘇家屯區",
     "w0": {
       "initial": "s",
-      "final": "oeng",
-      "tone": "6"
+      "final": "ou",
+      "tone": "1"
     },
     "w1": {
-      "initial": "f",
-      "final": "ong",
+      "initial": "g",
+      "final": "aa",
       "tone": "1"
     },
     "w2": {
-      "initial": "b",
-      "final": "ou",
-      "tone": "2"
+      "initial": "t",
+      "final": "yun",
+      "tone": "4"
     },
     "w3": {
-      "initial": "g",
-      "final": "im",
-      "tone": "3"
+      "initial": "k",
+      "final": "eoi",
+      "tone": "1"
     }
   },
   {
-    "idiom": "貪媁識食",
-    "idiom2": "貪威識食",
+    "idiom": "啼饑號寒",
+    "idiom2": "啼飢號寒",
     "w0": {
       "initial": "t",
-      "final": "aam",
-      "tone": "1"
+      "final": "ai",
+      "tone": "4"
     },
     "w1": {
-      "initial": "w",
-      "final": "ai",
+      "initial": "g",
+      "final": "ei",
       "tone": "1"
     },
     "w2": {
-      "initial": "s",
-      "final": "ik",
-      "tone": "1"
+      "initial": "h",
+      "final": "ou",
+      "tone": "4"
     },
     "w3": {
-      "initial": "s",
-      "final": "ik",
-      "tone": "6"
+      "initial": "h",
+      "final": "on",
+      "tone": "4"
     }
   },
   {
@@ -27000,51 +35592,51 @@ const duplicates = [
     }
   },
   {
-    "idiom": "通用電氣",
-    "idiom2": "通用電器",
+    "idiom": "託洛茨基",
+    "idiom2": "托洛茨基",
     "w0": {
       "initial": "t",
-      "final": "ung",
-      "tone": "1"
+      "final": "ok",
+      "tone": "3"
     },
     "w1": {
-      "initial": "j",
-      "final": "ung",
+      "initial": "l",
+      "final": "ok",
       "tone": "6"
     },
     "w2": {
-      "initial": "d",
-      "final": "in",
-      "tone": "6"
+      "initial": "c",
+      "final": "i",
+      "tone": "4"
     },
     "w3": {
-      "initial": "h",
+      "initial": "g",
       "final": "ei",
-      "tone": "3"
+      "tone": "1"
     }
   },
   {
-    "idiom": "脫氧核糖",
-    "idiom2": "脫氧覈糖",
+    "idiom": "托木爾峯",
+    "idiom2": "托木爾峰",
     "w0": {
       "initial": "t",
-      "final": "yut",
+      "final": "ok",
       "tone": "3"
     },
     "w1": {
-      "initial": "j",
-      "final": "oeng",
-      "tone": "5"
-    },
-    "w2": {
-      "initial": "h",
-      "final": "at",
+      "initial": "m",
+      "final": "uk",
       "tone": "6"
     },
+    "w2": {
+      "initial": "j",
+      "final": "i",
+      "tone": "5"
+    },
     "w3": {
-      "initial": "t",
-      "final": "ong",
-      "tone": "4"
+      "initial": "f",
+      "final": "ung",
+      "tone": "1"
     }
   },
   {
@@ -27168,152 +35760,8 @@ const duplicates = [
     }
   },
   {
-    "idiom": "永誌不忘",
-    "idiom2": "永志不忘",
-    "w0": {
-      "initial": "w",
-      "final": "ing",
-      "tone": "5"
-    },
-    "w1": {
-      "initial": "z",
-      "final": "i",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "at",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "m",
-      "final": "ong",
-      "tone": "4"
-    }
-  },
-  {
-    "idiom": "黃粱一夢",
-    "idiom2": "黃梁一夢",
-    "w0": {
-      "initial": "w",
-      "final": "ong",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "l",
-      "final": "oeng",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "at",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "m",
-      "final": "ung",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "黃粱一夢",
-    "idiom2": "黃樑一夢",
-    "w0": {
-      "initial": "w",
-      "final": "ong",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "l",
-      "final": "oeng",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "at",
-      "tone": "1"
-    },
-    "w3": {
-      "initial": "m",
-      "final": "ung",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "烏煙瘴氣",
-    "idiom2": "污菸障氣",
-    "w0": {
-      "initial": "w",
-      "final": "u",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "z",
-      "final": "oeng",
-      "tone": "3"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "ei",
-      "tone": "3"
-    }
-  },
-  {
-    "idiom": "烏煙瘴氣",
-    "idiom2": "烏菸瘴氣",
-    "w0": {
-      "initial": "w",
-      "final": "u",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "j",
-      "final": "in",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "z",
-      "final": "oeng",
-      "tone": "3"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "ei",
-      "tone": "3"
-    }
-  },
-  {
     "idiom": "烏孜別克",
     "idiom2": "烏滋別克",
-    "w0": {
-      "initial": "w",
-      "final": "u",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "z",
-      "final": "i",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "b",
-      "final": "it",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "ak",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "烏孜別克",
-    "idiom2": "烏茲別克",
     "w0": {
       "initial": "w",
       "final": "u",
@@ -27480,54 +35928,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "鬍鬚簕特",
-    "idiom2": "鬍鬚勒特",
-    "w0": {
-      "initial": "w",
-      "final": "u",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "ou",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "l",
-      "final": "ak",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "d",
-      "final": "ak",
-      "tone": "6"
-    }
-  },
-  {
-    "idiom": "回轉壽司",
-    "idiom2": "迴轉壽司",
-    "w0": {
-      "initial": "w",
-      "final": "ui",
-      "tone": "4"
-    },
-    "w1": {
-      "initial": "z",
-      "final": "yun",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "au",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "s",
-      "final": "i",
-      "tone": "1"
-    }
-  },
-  {
     "idiom": "滙豐銀行",
     "idiom2": "匯豐銀行",
     "w0": {
@@ -27600,30 +36000,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "真才實學",
-    "idiom2": "真材實學",
-    "w0": {
-      "initial": "z",
-      "final": "an",
-      "tone": "1"
-    },
-    "w1": {
-      "initial": "c",
-      "final": "oi",
-      "tone": "4"
-    },
-    "w2": {
-      "initial": "s",
-      "final": "at",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "ok",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "真系火滾",
     "idiom2": "真係火滾",
     "w0": {
@@ -27672,30 +36048,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "振振有辭",
-    "idiom2": "振振有詞",
-    "w0": {
-      "initial": "z",
-      "final": "an",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "z",
-      "final": "an",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "j",
-      "final": "au",
-      "tone": "5"
-    },
-    "w3": {
-      "initial": "c",
-      "final": "i",
-      "tone": "4"
-    }
-  },
-  {
     "idiom": "爭風吃醋",
     "idiom2": "爭風喫醋",
     "w0": {
@@ -27717,6 +36069,30 @@ const duplicates = [
       "initial": "c",
       "final": "ou",
       "tone": "3"
+    }
+  },
+  {
+    "idiom": "舟山羣島",
+    "idiom2": "舟山群島",
+    "w0": {
+      "initial": "z",
+      "final": "au",
+      "tone": "1"
+    },
+    "w1": {
+      "initial": "s",
+      "final": "aan",
+      "tone": "1"
+    },
+    "w2": {
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
+    },
+    "w3": {
+      "initial": "d",
+      "final": "ou",
+      "tone": "2"
     }
   },
   {
@@ -27768,104 +36144,8 @@ const duplicates = [
     }
   },
   {
-    "idiom": "指手畫腳",
-    "idiom2": "指手劃腳",
-    "w0": {
-      "initial": "z",
-      "final": "i",
-      "tone": "2"
-    },
-    "w1": {
-      "initial": "s",
-      "final": "au",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "w",
-      "final": "aak",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "g",
-      "final": "oek",
-      "tone": "3"
-    }
-  },
-  {
-    "idiom": "紙紮下扒",
-    "idiom2": "紙扎下巴",
-    "w0": {
-      "initial": "z",
-      "final": "i",
-      "tone": "2"
-    },
-    "w1": {
-      "initial": "z",
-      "final": "aat",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "p",
-      "final": "aa",
-      "tone": "4"
-    }
-  },
-  {
-    "idiom": "紙紮下扒",
-    "idiom2": "紙紮下巴",
-    "w0": {
-      "initial": "z",
-      "final": "i",
-      "tone": "2"
-    },
-    "w1": {
-      "initial": "z",
-      "final": "aat",
-      "tone": "3"
-    },
-    "w2": {
-      "initial": "h",
-      "final": "aa",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "p",
-      "final": "aa",
-      "tone": "4"
-    }
-  },
-  {
-    "idiom": "自討苦吃",
-    "idiom2": "自討苦喫",
-    "w0": {
-      "initial": "z",
-      "final": "i",
-      "tone": "6"
-    },
-    "w1": {
-      "initial": "t",
-      "final": "ou",
-      "tone": "2"
-    },
-    "w2": {
-      "initial": "f",
-      "final": "u",
-      "tone": "2"
-    },
-    "w3": {
-      "initial": "h",
-      "final": "ek",
-      "tone": "3"
-    }
-  },
-  {
-    "idiom": "積穀防饑",
-    "idiom2": "積穀防飢",
+    "idiom": "積穀防飢",
+    "idiom2": "積穀防饑",
     "w0": {
       "initial": "z",
       "final": "ik",
@@ -27960,30 +36240,6 @@ const duplicates = [
     }
   },
   {
-    "idiom": "節肢動物",
-    "idiom2": "節支動物",
-    "w0": {
-      "initial": "z",
-      "final": "it",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "z",
-      "final": "i",
-      "tone": "1"
-    },
-    "w2": {
-      "initial": "d",
-      "final": "ung",
-      "tone": "6"
-    },
-    "w3": {
-      "initial": "m",
-      "final": "at",
-      "tone": "6"
-    }
-  },
-  {
     "idiom": "坐吃享福",
     "idiom2": "坐喫享福",
     "w0": {
@@ -28056,27 +36312,27 @@ const duplicates = [
     }
   },
   {
-    "idiom": "綜合報道",
-    "idiom2": "綜合報導",
+    "idiom": "中沙羣島",
+    "idiom2": "中沙群島",
     "w0": {
       "initial": "z",
       "final": "ung",
-      "tone": "3"
+      "tone": "1"
     },
     "w1": {
-      "initial": "h",
-      "final": "ap",
-      "tone": "6"
+      "initial": "s",
+      "final": "aa",
+      "tone": "1"
     },
     "w2": {
-      "initial": "b",
-      "final": "ou",
-      "tone": "3"
+      "initial": "kw",
+      "final": "an",
+      "tone": "4"
     },
     "w3": {
       "initial": "d",
       "final": "ou",
-      "tone": "6"
+      "tone": "2"
     }
   },
   {
@@ -28096,30 +36352,6 @@ const duplicates = [
       "initial": "z",
       "final": "au",
       "tone": "1"
-    },
-    "w3": {
-      "initial": "z",
-      "final": "i",
-      "tone": "1"
-    }
-  },
-  {
-    "idiom": "啜核荔枝",
-    "idiom2": "啜覈荔枝",
-    "w0": {
-      "initial": "z",
-      "final": "yut",
-      "tone": "3"
-    },
-    "w1": {
-      "initial": "w",
-      "final": "at",
-      "tone": "6"
-    },
-    "w2": {
-      "initial": "l",
-      "final": "ai",
-      "tone": "6"
     },
     "w3": {
       "initial": "z",
